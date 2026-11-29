@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-11-29T17:15:00Z",
+ "scraped_at": "2026-11-29T18:15:00Z",
  "searches_ok": 38,
  "searches_failed": 0,
  "booking_status": "57 of 57 flights had booking-site prices",
@@ -380,19 +380,6 @@
     ]
    },
    {
-    "price": 35065,
-    "airline": "Qatar Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DOH",
-    "layover_min": 850,
-    "departs": "09:55",
-    "arrives": "06:35",
-    "next_day": true,
-    "journey_min": 1510,
-    "flight_nos": "QR 571 + QR 41"
-   },
-   {
     "price": 38160,
     "airline": "Oman Air",
     "to": "CDG",
@@ -430,6 +417,19 @@
     "next_day": false,
     "journey_min": 725,
     "flight_nos": "TK 717 + TK 1825"
+   },
+   {
+    "price": 47042,
+    "airline": "Finnair",
+    "to": "CDG",
+    "stops": 1,
+    "via": "HEL",
+    "layover_min": 115,
+    "departs": "07:50",
+    "arrives": "18:15",
+    "next_day": false,
+    "journey_min": 895,
+    "flight_nos": "AY 122 + AY 1577"
    },
    {
     "price": 48803,
@@ -839,17 +839,17 @@
     "flight_nos": "AY 122 + AY 1577"
    },
    {
-    "price": 42155,
-    "airline": "Turkish Airlines",
+    "price": 42810,
+    "airline": "Etihad",
     "to": "CDG",
     "stops": 1,
-    "via": "IST",
-    "layover_min": 75,
-    "departs": "06:55",
-    "arrives": "14:30",
+    "via": "AUH",
+    "layover_min": 85,
+    "departs": "10:10",
+    "arrives": "18:35",
     "next_day": false,
-    "journey_min": 725,
-    "flight_nos": "TK 717 + TK 1825"
+    "journey_min": 775,
+    "flight_nos": "EY 213 + EY 33"
    },
    {
     "price": 44836,
@@ -2377,7 +2377,7 @@
     "flight_nos": "AI 143"
    },
    {
-    "price": 68049,
+    "price": 68543,
     "airline": "Air France",
     "to": "CDG",
     "stops": 0,
@@ -2599,6 +2599,25 @@
     ]
    },
    {
+    "price": 43071,
+    "airline": "Saudia",
+    "to": "CDG",
+    "stops": 1,
+    "via": "JED",
+    "layover_min": 1105,
+    "departs": "11:25",
+    "arrives": "13:55",
+    "next_day": true,
+    "journey_min": 1800,
+    "flight_nos": "SV 757 + SV 127",
+    "sites": [
+     {
+      "name": "Saudia (airline)",
+      "price": 43071
+     }
+    ]
+   },
+   {
     "price": 43823,
     "airline": "Etihad",
     "to": "CDG",
@@ -2632,13 +2651,7 @@
     "arrives": "13:55",
     "next_day": true,
     "journey_min": 1280,
-    "flight_nos": "SV 759 + SV 127",
-    "sites": [
-     {
-      "name": "Saudia (airline)",
-      "price": 44153
-     }
-    ]
+    "flight_nos": "SV 759 + SV 127"
    },
    {
     "price": 44836,
