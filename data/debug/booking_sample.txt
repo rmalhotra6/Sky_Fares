@@ -1,4 +1,4 @@
-https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTAzLTE3Ih8KA0RFTBIKMjAyNy0wMy0xNxoDTEhSKgJCQTIDMTM2IiAKA0xIUhIKMjAyNy0wMy0xNxoDT1JZKgJWWTIEODA1OGoHCAESA0RFTHIHCAESA09SWUABSAFwAYIBCwj___________8BmAEC&hl=en-GB&curr=INR&gl=IN
+https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTAzLTE5Ih8KA0RFTBIKMjAyNy0wMy0xORoDTEhSKgJCQTIDMTM2IiAKA0xIUhIKMjAyNy0wMy0xORoDT1JZKgJWWTIEODA1OGoHCAESA0RFTHIHCAESA09SWUABSAFwAYIBCwj___________8BmAEC&hl=en-GB&curr=INR&gl=IN
 
 Skip to main content
 Accessibility feedback
@@ -15,7 +15,7 @@ One-wayEconomy
 Lowest total price
 Selected flights
 Track prices
-Wed 17 Mar
+Fri 19 Mar
 07:30
  – 
 17:45
@@ -52,7 +52,7 @@ Standard boarding
 1st checked bag up to 23 kg free
 Continue
 Business or similar
-₹201,720
+₹266,094
 No refunds
 Ticket changes for a fee
 Seat selection for a fee
@@ -83,11 +83,11 @@ Price history for these flights
 15 days ago
 8 days ago
 1 day ...
-₹56,000
-₹54,000
-₹52,000
-₹50,000
-₹48,000
+₹75,000
+₹67,500
+₹60,000
+₹52,500
+₹45,000
 Language​English (United Kingdom)
 Location​India
 CurrencyINR
