@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-11-30T00:16:00Z",
+ "scraped_at": "2026-11-30T01:16:00Z",
  "searches_ok": 38,
  "searches_failed": 0,
  "booking_status": "57 of 57 flights had booking-site prices",
@@ -71,18 +71,18 @@
    "departs": "04:35"
   },
   "Gulf Air (airline)": {
-   "price": 30888,
-   "date": "2027-04-01",
+   "price": 33828,
+   "date": "2027-03-20",
    "airline": "Gulf Air",
    "route": "via BAH",
-   "departs": "21:50"
+   "departs": "21:35"
   },
-  "Saudia (airline)": {
-   "price": 38005,
-   "date": "2027-04-02",
-   "airline": "Saudia",
-   "route": "via JED",
-   "departs": "20:05"
+  "Emirates (airline)": {
+   "price": 38714,
+   "date": "2027-03-30",
+   "airline": "Emirates",
+   "route": "via DXB",
+   "departs": "11:00"
   },
   "Kuwait Airways (airline)": {
    "price": 25068,
@@ -90,6 +90,20 @@
    "airline": "Kuwait Airways",
    "route": "via KWI",
    "departs": "03:00"
+  },
+  "Azerbaijan Airlines (airline)": {
+   "price": 28183,
+   "date": "2027-04-01",
+   "airline": "Azerbaijan Airlines",
+   "route": "via GYD",
+   "departs": "05:10"
+  },
+  "Saudia (airline)": {
+   "price": 38005,
+   "date": "2027-04-02",
+   "airline": "Saudia",
+   "route": "via JED",
+   "departs": "20:05"
   }
  },
  "options": {
@@ -220,7 +234,7 @@
     "flight_nos": "BA 256 + VY 8058"
    },
    {
-    "price": 51673,
+    "price": 51648,
     "airline": "Virgin Atlantic / Air France",
     "to": "CDG",
     "stops": 1,
@@ -1010,19 +1024,6 @@
     "next_day": true,
     "journey_min": 820,
     "flight_nos": "GF 135 + GF 19"
-   },
-   {
-    "price": 35065,
-    "airline": "Qatar Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DOH",
-    "layover_min": 850,
-    "departs": "09:55",
-    "arrives": "06:35",
-    "next_day": true,
-    "journey_min": 1510,
-    "flight_nos": "QR 571 + QR 41"
    },
    {
     "price": 41141,
@@ -1955,6 +1956,19 @@
     "flight_nos": "BA 136 + VY 8058"
    },
    {
+    "price": 58482,
+    "airline": "Gulf Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "BAH",
+    "layover_min": 85,
+    "departs": "21:35",
+    "arrives": "06:45",
+    "next_day": true,
+    "journey_min": 820,
+    "flight_nos": "GF 135 + GF 19"
+   },
+   {
     "price": 63467,
     "airline": "British Airways / Vueling",
     "to": "ORY",
@@ -2100,19 +2114,6 @@
     "flight_nos": "WY 242 + WY 131"
    },
    {
-    "price": 39146,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 85,
-    "departs": "21:35",
-    "arrives": "06:45",
-    "next_day": true,
-    "journey_min": 820,
-    "flight_nos": "GF 135 + GF 19"
-   },
-   {
     "price": 41141,
     "airline": "Finnair",
     "to": "CDG",
@@ -2137,6 +2138,19 @@
     "next_day": false,
     "journey_min": 1110,
     "flight_nos": "EY 219 + EY 33"
+   },
+   {
+    "price": 52045,
+    "airline": "Gulf Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "BAH",
+    "layover_min": 85,
+    "departs": "21:35",
+    "arrives": "06:45",
+    "next_day": true,
+    "journey_min": 820,
+    "flight_nos": "GF 135 + GF 19"
    },
    {
     "price": 62049,
@@ -2298,6 +2312,19 @@
     "next_day": true,
     "journey_min": 1125,
     "flight_nos": "6E 1345 + QR 41"
+   },
+   {
+    "price": 41103,
+    "airline": "Gulf Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "BAH",
+    "layover_min": 1040,
+    "departs": "05:40",
+    "arrives": "06:45",
+    "next_day": true,
+    "journey_min": 1775,
+    "flight_nos": "GF 131 + GF 19"
    },
    {
     "price": 42810,
@@ -2582,12 +2609,12 @@
     "to": "CDG",
     "stops": 1,
     "via": "DOH",
-    "layover_min": 1275,
+    "layover_min": 870,
     "departs": "15:55",
-    "arrives": "21:10",
+    "arrives": "14:25",
     "next_day": true,
-    "journey_min": 1965,
-    "flight_nos": "6E 1345 + QR 37",
+    "journey_min": 1560,
+    "flight_nos": "6E 1345 + QR 39",
     "sites": [
      {
       "name": "Qatar Airways (airline)",
@@ -2600,7 +2627,30 @@
     ]
    },
    {
-    "price": 43823,
+    "price": 32136,
+    "airline": "IndiGo / Qatar Airways",
+    "to": "CDG",
+    "stops": 1,
+    "via": "DOH",
+    "layover_min": 955,
+    "departs": "21:30",
+    "arrives": "21:10",
+    "next_day": true,
+    "journey_min": 1630,
+    "flight_nos": "6E 1307 + QR 37",
+    "sites": [
+     {
+      "name": "Qatar Airways (airline)",
+      "price": 32136
+     },
+     {
+      "name": "Gotogate",
+      "price": 34166
+     }
+    ]
+   },
+   {
+    "price": 37534,
     "airline": "Etihad",
     "to": "CDG",
     "stops": 1,
@@ -2633,13 +2683,7 @@
     "arrives": "13:55",
     "next_day": true,
     "journey_min": 1280,
-    "flight_nos": "SV 759 + SV 127",
-    "sites": [
-     {
-      "name": "Saudia (airline)",
-      "price": 44153
-     }
-    ]
+    "flight_nos": "SV 759 + SV 127"
    },
    {
     "price": 44836,
@@ -2679,19 +2723,6 @@
     "next_day": false,
     "journey_min": 860,
     "flight_nos": "WY 242 + WY 131"
-   },
-   {
-    "price": 55299,
-    "airline": "LOT",
-    "to": "CDG",
-    "stops": 1,
-    "via": "WAW",
-    "layover_min": 225,
-    "departs": "08:00",
-    "arrives": "18:50",
-    "next_day": false,
-    "journey_min": 860,
-    "flight_nos": "LO 72 + LO 335"
    },
    {
     "price": 59860,
@@ -2843,19 +2874,6 @@
     ]
    },
    {
-    "price": 39523,
-    "airline": "Oman Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "MCT",
-    "layover_min": 1220,
-    "departs": "16:00",
-    "arrives": "19:45",
-    "next_day": true,
-    "journey_min": 1875,
-    "flight_nos": "WY 246 + WY 131"
-   },
-   {
     "price": 52045,
     "airline": "Gulf Air",
     "to": "CDG",
@@ -2906,6 +2924,19 @@
     "next_day": false,
     "journey_min": 760,
     "flight_nos": "EY 219 + EY 35"
+   },
+   {
+    "price": 58467,
+    "airline": "Turkish Airlines",
+    "to": "CDG",
+    "stops": 1,
+    "via": "IST",
+    "layover_min": 95,
+    "departs": "06:20",
+    "arrives": "15:05",
+    "next_day": false,
+    "journey_min": 735,
+    "flight_nos": "TK 717 + TK 1825"
    },
    {
     "price": 82684,
@@ -3012,29 +3043,6 @@
     ]
    },
    {
-    "price": 37534,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 1175,
-    "departs": "04:50",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 1835,
-    "flight_nos": "EY 219 + EY 31",
-    "sites": [
-     {
-      "name": "Etihad (airline)",
-      "price": 37534
-     },
-     {
-      "name": "Gotogate",
-      "price": 39564
-     }
-    ]
-   },
-   {
     "price": 38714,
     "airline": "Emirates",
     "to": "CDG",
@@ -3045,20 +3053,21 @@
     "arrives": "20:00",
     "next_day": false,
     "journey_min": 750,
-    "flight_nos": "EK 511 + EK 75"
-   },
-   {
-    "price": 39146,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 110,
-    "departs": "21:50",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 815,
-    "flight_nos": "GF 135 + GF 19"
+    "flight_nos": "EK 511 + EK 75",
+    "sites": [
+     {
+      "name": "Emirates (airline)",
+      "price": 38714
+     },
+     {
+      "name": "Wego",
+      "price": 39554
+     },
+     {
+      "name": "Travomint",
+      "price": 41201
+     }
+    ]
    },
    {
     "price": 41141,
@@ -3098,6 +3107,32 @@
     "next_day": false,
     "journey_min": 860,
     "flight_nos": "LO 72 + LO 335"
+   },
+   {
+    "price": 52045,
+    "airline": "Gulf Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "BAH",
+    "layover_min": 110,
+    "departs": "21:50",
+    "arrives": "07:55",
+    "next_day": true,
+    "journey_min": 815,
+    "flight_nos": "GF 135 + GF 19"
+   },
+   {
+    "price": 61295,
+    "airline": "Etihad",
+    "to": "CDG",
+    "stops": 1,
+    "via": "AUH",
+    "layover_min": 165,
+    "departs": "09:25",
+    "arrives": "19:30",
+    "next_day": false,
+    "journey_min": 815,
+    "flight_nos": "EY 213 + EY 33"
    },
    {
     "price": 82684,
@@ -3204,25 +3239,33 @@
     ]
    },
    {
-    "price": 43823,
+    "price": 44836,
     "airline": "Etihad",
     "to": "CDG",
     "stops": 1,
     "via": "AUH",
-    "layover_min": 1175,
+    "layover_min": 80,
     "departs": "04:50",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 1835,
-    "flight_nos": "EY 219 + EY 31",
+    "arrives": "14:00",
+    "next_day": false,
+    "journey_min": 760,
+    "flight_nos": "EY 219 + EY 35",
     "sites": [
      {
       "name": "Etihad (airline)",
-      "price": 43823
+      "price": 44836
+     },
+     {
+      "name": "FlightsMojo",
+      "price": 44836
+     },
+     {
+      "name": "Wego",
+      "price": 44836
      },
      {
       "name": "Gotogate",
-      "price": 45853
+      "price": 46866
      }
     ]
    },
@@ -3379,33 +3422,6 @@
     ]
    },
    {
-    "price": 27370,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 110,
-    "departs": "21:50",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 815,
-    "flight_nos": "GF 135 + GF 19",
-    "sites": [
-     {
-      "name": "Gulf Air (airline)",
-      "price": 30888
-     },
-     {
-      "name": "Wego",
-      "price": 30888
-     },
-     {
-      "name": "Travomint",
-      "price": 32432
-     }
-    ]
-   },
-   {
     "price": 28183,
     "airline": "Azerbaijan Airlines",
     "to": "CDG",
@@ -3416,7 +3432,30 @@
     "arrives": "10:55",
     "next_day": true,
     "journey_min": 1995,
-    "flight_nos": "J2 508 + J2 133"
+    "flight_nos": "J2 508 + J2 133",
+    "sites": [
+     {
+      "name": "Gotogate",
+      "price": 28001
+     },
+     {
+      "name": "Azerbaijan Airlines (airline)",
+      "price": 28183
+     }
+    ]
+   },
+   {
+    "price": 30888,
+    "airline": "Gulf Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "BAH",
+    "layover_min": 110,
+    "departs": "21:50",
+    "arrives": "07:55",
+    "next_day": true,
+    "journey_min": 815,
+    "flight_nos": "GF 135 + GF 19"
    },
    {
     "price": 34285,
@@ -3628,7 +3667,7 @@
     "flight_nos": "GF 135 + GF 19"
    },
    {
-    "price": 54949,
+    "price": 55164,
     "airline": "Finnair",
     "to": "CDG",
     "stops": 1,
