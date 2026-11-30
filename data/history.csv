@@ -6214,3 +6214,14 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-11-30T06:16:00Z,2027-03-30,29868,82684,29868,,IndiGo / Qatar Airways,via DOH,12,29868,Qatar Airways (airline)
 2026-11-30T06:16:00Z,2027-03-31,29868,82684,29868,,IndiGo / Qatar Airways,via DOH,12,29868,Qatar Airways (airline)
 2026-11-30T06:16:00Z,2027-04-02,25068,70028,25068,,Kuwait Airways,via KWI,12,25068,Kuwait Airways (airline)
+2026-11-30T07:17:00Z,2027-03-15,38160,68026,38160,,Oman Air,via MCT,11,,
+2026-11-30T07:17:00Z,2027-03-17,27736,58939,27736,48803,Gulf Air,via BAH,15,27736,Travomint
+2026-11-30T07:17:00Z,2027-03-18,27736,58939,27736,48803,Gulf Air,via BAH,14,27736,Travomint
+2026-11-30T07:17:00Z,2027-03-19,48803,,,48803,British Airways / Vueling,via LHR,2,48803,British Airways (airline)
+2026-11-30T07:17:00Z,2027-03-20,48803,,,48803,British Airways / Vueling,via LHR,2,48803,British Airways (airline)
+2026-11-30T07:17:00Z,2027-03-21,80792,,,80792,British Airways / Vueling,via LHR,1,80792,British Airways (airline)
+2026-11-30T07:17:00Z,2027-03-22,70229,,,70229,British Airways / Vueling,via LHR,1,70229,British Airways (airline)
+2026-11-30T07:17:00Z,2027-03-25,62049,,,62049,British Airways / Vueling,via LHR,2,62049,British Airways (airline)
+2026-11-30T07:17:00Z,2027-03-26,62049,,,62049,British Airways / Vueling,via LHR,1,62049,British Airways (airline)
+2026-11-30T07:17:00Z,2027-03-28,32136,78722,32136,,IndiGo / Qatar Airways,via DOH,14,32136,Qatar Airways (airline)
+2026-11-30T07:17:00Z,2027-03-31,29868,82684,29868,,IndiGo / Qatar Airways,via DOH,12,29868,Qatar Airways (airline)
