@@ -6597,3 +6597,19 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-12-01T12:21:00Z,2027-03-31,29950,82761,29950,,IndiGo / Qatar Airways,via DOH,13,29950,Qatar Airways (airline)
 2026-12-01T12:21:00Z,2027-04-01,25104,69148,25104,,Kuwait Airways,via KWI,12,25104,Kuwait Airways (airline)
 2026-12-01T12:21:00Z,2027-04-02,25104,68650,25104,,Kuwait Airways,via KWI,11,25104,Kuwait Airways (airline)
+2026-12-01T13:21:00Z,2027-03-15,48977,,,48977,British Airways / Vueling,via LHR,3,48977,British Airways (airline)
+2026-12-01T13:21:00Z,2027-03-16,48977,,,48977,British Airways / Vueling,via LHR,3,48977,British Airways (airline)
+2026-12-01T13:21:00Z,2027-03-17,28190,59016,28190,48977,Gulf Air,via BAH,15,28190,Travomint
+2026-12-01T13:21:00Z,2027-03-18,28190,59016,28190,48977,Gulf Air,via BAH,14,28190,Travomint
+2026-12-01T13:21:00Z,2027-03-19,48977,,,48977,British Airways / Vueling,via LHR,2,48977,British Airways (airline)
+2026-12-01T13:21:00Z,2027-03-20,32177,68103,32177,,IndiGo / Qatar Airways,via DOH,12,32177,Qatar Airways (airline)
+2026-12-01T13:21:00Z,2027-03-21,31452,55488,31452,80966,Qatar Airways,via DOH,22,31452,Qatar Airways (airline)
+2026-12-01T13:21:00Z,2027-03-22,62223,,,62223,British Airways / Vueling,via LHR,1,62223,British Airways (airline)
+2026-12-01T13:21:00Z,2027-03-23,62223,,,62223,British Airways / Vueling,via LHR,1,62223,British Airways (airline)
+2026-12-01T13:21:00Z,2027-03-25,28190,79821,28190,48977,Gulf Air,via BAH,14,29473,Qatar Airways (airline)
+2026-12-01T13:21:00Z,2027-03-27,48977,,,48977,British Airways / Vueling,via LHR,2,48977,British Airways (airline)
+2026-12-01T13:21:00Z,2027-03-28,37614,68156,37614,,Etihad,via AUH,13,37614,Etihad (airline)
+2026-12-01T13:21:00Z,2027-03-29,28190,82761,28190,,Gulf Air,via BAH,12,28190,Travomint
+2026-12-01T13:21:00Z,2027-03-30,28190,82761,28190,,Gulf Air,via BAH,13,28190,Travomint
+2026-12-01T13:21:00Z,2027-04-01,25104,69148,25104,,Kuwait Airways,via KWI,12,25104,Kuwait Airways (airline)
+2026-12-01T13:21:00Z,2027-04-02,25104,68650,25104,,Kuwait Airways,via KWI,11,25104,Kuwait Airways (airline)
