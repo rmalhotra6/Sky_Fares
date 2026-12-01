@@ -6380,3 +6380,18 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-11-30T23:19:00Z,2027-03-27,32258,78241,32258,48977,Gulf Air,via BAH,13,31826,Travomint
 2026-11-30T23:19:00Z,2027-03-28,37614,78241,37614,,Etihad,via AUH,15,37614,Etihad (airline)
 2026-11-30T23:19:00Z,2027-04-01,25104,69148,25104,,Kuwait Airways,via KWI,12,25104,Kuwait Airways (airline)
+2026-12-01T00:19:00Z,2027-03-15,32427,68103,32427,62223,Etihad,via AUH,16,32427,Etihad (airline)
+2026-12-01T00:19:00Z,2027-03-16,48977,,,48977,British Airways / Vueling,via LHR,3,48977,British Airways (airline)
+2026-12-01T00:19:00Z,2027-03-17,48977,,,48977,British Airways / Vueling,via LHR,2,48977,British Airways (airline)
+2026-12-01T00:19:00Z,2027-03-18,48977,,,48977,British Airways / Vueling,via LHR,2,,
+2026-12-01T00:19:00Z,2027-03-19,48977,,,48977,British Airways / Vueling,via LHR,2,48977,British Airways (airline)
+2026-12-01T00:19:00Z,2027-03-20,32177,68103,32177,,IndiGo / Qatar Airways,via DOH,13,31826,Travomint
+2026-12-01T00:19:00Z,2027-03-21,31452,55488,31452,80966,Qatar Airways,via DOH,14,31452,Qatar Airways (airline)
+2026-12-01T00:19:00Z,2027-03-23,28190,68103,28190,62223,Gulf Air,via BAH,13,27736,Travomint
+2026-12-01T00:19:00Z,2027-03-24,29473,68103,29473,,Qatar Airways,via DOH,12,29473,Qatar Airways (airline)
+2026-12-01T00:19:00Z,2027-03-25,28190,79821,28190,,Gulf Air,via BAH,11,27736,Travomint
+2026-12-01T00:19:00Z,2027-03-26,29473,68103,29473,,Qatar Airways,via DOH,13,29473,Qatar Airways (airline)
+2026-12-01T00:19:00Z,2027-03-28,37614,78241,37614,,Etihad,via AUH,15,37614,Etihad (airline)
+2026-12-01T00:19:00Z,2027-03-29,31216,82761,31216,,Gulf Air,via BAH,12,30762,Travomint
+2026-12-01T00:19:00Z,2027-03-30,29950,82761,29950,,IndiGo / Qatar Airways,via DOH,12,27736,Travomint
+2026-12-01T00:19:00Z,2027-04-01,25104,69148,25104,,Kuwait Airways,via KWI,12,25104,Kuwait Airways (airline)
