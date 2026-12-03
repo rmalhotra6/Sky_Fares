@@ -404,12 +404,12 @@ Book with FlightsMojo
 ₹32,297
 Continue
 View options
-Book with Gotogate
-₹34,308
-Continue
-View options
 Book with wego
 ₹32,297
+Continue
+View options
+Book with Gotogate
+₹34,308
 Continue
 View options
 Prices include required taxes + fees for 1 adult. Optional charges and bag fees may apply.
@@ -2379,7 +2379,7 @@ Help Centre
 
 Displayed currencies may differ from the currencies used to purchase flights. Learn more
 
-===== EY 217 + EY 33 | https://www.google.com/travel/flights/booking?tfs=CBwQAhpfEgoyMDI3LTAzLTI2Ih8KA0RFTBIKMjAyNy0wMy0yNhoDQVVIKgJFWTIDMjE3Ih4KA0FVSBIKMjAyNy0wMy0yNxoDQ0RHKgJFWTICMzNqBwgBEgNERUxyBwgBEgNDREdAAUgBcAGCAQsI____________AZgBAg&hl=en-GB&curr=INR&gl=IN
+===== BA 136 + VY 8058 | https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTAzLTI2Ih8KA0RFTBIKMjAyNy0wMy0yNhoDTEhSKgJCQTIDMTM2IiAKA0xIUhIKMjAyNy0wMy0yNhoDT1JZKgJWWTIEODA1OGoHCAESA0RFTHIHCAESA09SWUABSAFwAYIBCwj___________8BmAEC&hl=en-GB&curr=INR&gl=IN
 Skip to main content
 Accessibility feedback
 Change appearance
@@ -2391,201 +2391,68 @@ New Delhi
 Paris
 One-wayEconomy
 1 passenger
-₹29,152
+₹61,989
 Lowest total price
-Travel update
-Air traffic disruptions may affect flights.
 Selected flights
 Track prices
 Fri 26 Mar
-22:05
+07:30
  – 
-18:35+1
-Etihad
-25 hrs
-DEL–CDG
+17:45
+British Airways, Vueling
+14 hrs 45 min
+DEL–ORY
 1 stop
-13 hrs 40 min AUH
-457 kg CO2e
--6% emissions
+3 hrs 20 min LHR
+510 kg CO2e
+Avg emissions
+Booking options
+How options are ranked 
+Learn more about booking options
+Book with British AirwaysAirline
+Hide options
+Standard Economy or similar
+₹61,989
+No refunds
+Ticket changes for a fee
+Seat selection for a fee
+Standard seat
+Standard boarding
 1 free carry-on
-No checked bags
-Fare non-refundable, taxes may be refundableNo ticket changes
-Baggage conditions apply to your entire trip. Baggage fees may be higher at the airport. Etihad bag policy
-Booking options
-How options are ranked 
-Learn more about booking options
-Book with EtihadAirline
-₹29,152
+1st checked bag up to 23 kg free
 Continue
-View options
-Book with Gotogate
-₹31,163
-Continue
-View options
-Prices include required taxes + fees for 1 adult. Optional charges and bag fees may apply.
-Price insights
-₹29,152 is low for Economy – ₹37,280 cheaper than usual
-The least expensive flights for similar trips to Paris usually cost between ₹51,000–105,000. 
-₹29,152 is low
-₹51,000
-₹105,000
-Price history for these flights
-18 days ago
-11 days ago
-4 days ago
-₹125,000
-₹100,000
-₹75,000
-₹50,000
-₹25,000
-Language​English (United Kingdom)
-Location​India
-CurrencyINR
-About
-Privacy
-Terms
-Join user studies
-Feedback
-Help Centre
-
-Displayed currencies may differ from the currencies used to purchase flights. Learn more
-
-===== 6E 1345 + QR 39 | https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAzLTI2IiAKA0RFTBIKMjAyNy0wMy0yNhoDRE9IKgI2RTIEMTM0NSIeCgNET0gSCjIwMjctMDMtMjcaA0NERyoCUVIyAjM5agcIARIDREVMcgcIARIDQ0RHQAFIAXABggELCP___________wGYAQI&hl=en-GB&curr=INR&gl=IN
-Skip to main content
-Accessibility feedback
-Change appearance
-Sign in
-Loading results
-Itinerary summary
-Share
-New Delhi
-Paris
-One-wayEconomy
-1 passenger
-₹30,861
-Lowest total price
-Travel update
-Air traffic disruptions may affect flights.
-Selected flights
-Track prices
-Fri 26 Mar
-16:20
- – 
-13:15+1
-IndiGo, Qatar Airways
-25 hrs 25 min
-DEL–CDG
-1 stop
-14 hrs DOH
-614 kg CO2e
-+26% emissions
-1st checked bag up to 25 kg free
-Partial refund for cancellationsTicket changes for a fee
-Baggage conditions apply to your entire trip. Baggage fees may be higher at the airport. Qatar Airways bag policy
-Booking options
-How options are ranked 
-Learn more about booking options
-Book with Qatar AirwaysAirline
-₹30,861
-Continue
-View options
-Book with Gotogate
-₹33,670
-Continue
-View options
-Prices include required taxes + fees for 1 adult. Optional charges and bag fees may apply.
-Price insights
-₹30,861 is low for Economy – ₹55,602 cheaper than usual
-The least expensive flights for similar trips to Paris usually cost between ₹63,000–125,000. 
-₹30,861 is low
-₹63,000
-₹125,000
-Price history for these flights
-60 day...
-53 days ago
-46 days ago
-39 days ago
-32 days ago
-25 days ago
-18 days ago
-11 days ago
-4 days...
-₹31,500
-₹30,000
-₹28,500
-Language​English (United Kingdom)
-Location​India
-CurrencyINR
-About
-Privacy
-Terms
-Join user studies
-Feedback
-Help Centre
-
-Displayed currencies may differ from the currencies used to purchase flights. Learn more
-
-===== QR 571 + QR 37 | https://www.google.com/travel/flights/booking?tfs=CBwQAhpfEgoyMDI3LTAzLTI2Ih8KA0RFTBIKMjAyNy0wMy0yNhoDRE9IKgJRUjIDNTcxIh4KA0RPSBIKMjAyNy0wMy0yNxoDQ0RHKgJRUjICMzdqBwgBEgNERUxyBwgBEgNDREdAAUgBcAGCAQsI____________AZgBAg&hl=en-GB&curr=INR&gl=IN
-Skip to main content
-Accessibility feedback
-Change appearance
-Sign in
-Loading results
-Itinerary summary
-Share
-New Delhi
-Paris
-One-wayEconomy
-1 passenger
-₹30,861
-Lowest total price
-Travel update
-Air traffic disruptions may affect flights.
-Selected flights
-Track prices
-Fri 26 Mar
-09:55
- – 
-20:30+1
-Qatar Airways
-39 hrs 5 min
-DEL–CDG
-1 stop
-28 hrs 5 min DOH
-606 kg CO2e
-+25% emissions
+Premium Economy or similar
+₹90,403
+No refunds
+Ticket changes for a fee
+Seat selection for a fee
+Premium seat
+Standard boarding
 1 free carry-on
-1st checked bag up to 25 kg free
-Partial refund for cancellationsTicket changes for a fee
-Baggage conditions apply to your entire trip. Baggage fees may be higher at the airport. Qatar Airways bag policy
-Booking options
-How options are ranked 
-Learn more about booking options
-Book with Qatar AirwaysAirline
-₹30,861
+1st checked bag up to 23 kg free
 Continue
-View options
-Book with Gotogate
-₹33,670
+Business Flex or similar
+₹859,019
+Full refunds
+Free change, possible fare difference
+Free seat selection
+Standard seat
+Standard boarding
+1 free carry-on
+1st checked bag up to 32 kg free
+Continue
+Fare and baggage conditions apply to your entire trip. Baggage fees may be higher at the airport. British Airways bag policy For non-refundable fare options, taxes may be refundable.
+Book with wego
+₹63,375
 Continue
 View options
 Prices include required taxes + fees for 1 adult. Optional charges and bag fees may apply.
 Price insights
-₹30,861 is low for Economy – ₹55,602 cheaper than usual
-The least expensive flights for similar trips to Paris usually cost between ₹63,000–125,000. 
-₹30,861 is low
-₹63,000
-₹125,000
-Price history for these flights
-18 days ago
-11 days ago
-4 days ago
-₹33,000
-₹32,000
-₹31,000
-₹30,000
-₹29,000
+₹61,989 is low for Economy – ₹68,844 cheaper than usual
+The least expensive flights for similar trips to Paris usually cost between ₹82,000–230,000. 
+₹61,989 is low
+₹82,000
+₹230,000
 Language​English (United Kingdom)
 Location​India
 CurrencyINR
@@ -2995,12 +2862,12 @@ Book with FlightsMojo
 ₹37,484
 Continue
 View options
-Book with Gotogate
-₹39,495
-Continue
-View options
 Book with wego
 ₹37,484
+Continue
+View options
+Book with Gotogate
+₹39,495
 Continue
 View options
 Prices include required taxes + fees for 1 adult. Optional charges and bag fees may apply.
@@ -3103,8 +2970,73 @@ Accessibility feedback
 Change appearance
 Sign in
 Loading results
-Oops, something went wrong.
-Reload
+Itinerary summary
+Share
+New Delhi
+Paris
+One-wayEconomy
+1 passenger
+₹30,620
+Lowest total price
+Travel update
+Air traffic disruptions may affect flights.
+Selected flights
+Track prices
+Mon 29 Mar
+21:30
+ – 
+14:25+1
+IndiGo, Qatar Airways
+20 hrs 25 min
+DEL–CDG
+1 stop
+9 hrs 10 min DOH
+594 kg CO2e
++22% emissions
+1st checked bag up to 25 kg free
+Partial refund for cancellationsTicket changes for a fee
+Baggage conditions apply to your entire trip. Baggage fees may be higher at the airport. Qatar Airways bag policy
+Booking options
+How options are ranked 
+Learn more about booking options
+Book with Qatar AirwaysAirline
+₹30,620
+Continue
+View options
+Book with FlightsMojo
+₹31,418
+Continue
+View options
+Book with wego
+₹31,418
+Continue
+View options
+Book with Gotogate
+₹33,429
+Continue
+View options
+Prices include required taxes + fees for 1 adult. Optional charges and bag fees may apply.
+Price insights
+₹30,620 is low for Economy – ₹55,843 cheaper than usual
+The least expensive flights for similar trips to Paris usually cost between ₹63,000–125,000. 
+₹30,620 is low
+₹63,000
+₹125,000
+Price history for these flights
+60 day...
+53 days ago
+46 days ago
+39 days ago
+32 days ago
+25 days ago
+18 days ago
+11 days ago
+4 days...
+₹100,000
+₹80,000
+₹60,000
+₹40,000
+₹20,000
 Language​English (United Kingdom)
 Location​India
 CurrencyINR
@@ -3412,7 +3344,7 @@ Help Centre
 
 Displayed currencies may differ from the currencies used to purchase flights. Learn more
 
-===== 6E 1345 + QR 39 | https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAzLTMxIiAKA0RFTBIKMjAyNy0wMy0zMRoDRE9IKgI2RTIEMTM0NSIeCgNET0gSCjIwMjctMDQtMDEaA0NERyoCUVIyAjM5agcIARIDREVMcgcIARIDQ0RHQAFIAXABggELCP___________wGYAQI&hl=en-GB&curr=INR&gl=IN
+===== 6E 1307 + QR 39 | https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAzLTMxIiAKA0RFTBIKMjAyNy0wMy0zMRoDRE9IKgI2RTIEMTMwNyIeCgNET0gSCjIwMjctMDQtMDEaA0NERyoCUVIyAjM5agcIARIDREVMcgcIARIDQ0RHQAFIAXABggELCP___________wGYAQI&hl=en-GB&curr=INR&gl=IN
 Skip to main content
 Accessibility feedback
 Change appearance
@@ -3424,23 +3356,23 @@ New Delhi
 Paris
 One-wayEconomy
 1 passenger
-₹30,861
+₹30,620
 Lowest total price
 Travel update
 Air traffic disruptions may affect flights.
 Selected flights
 Track prices
 Wed 31 Mar
-15:55
+21:30
  – 
 14:25+1
 IndiGo, Qatar Airways
-26 hrs
+20 hrs 25 min
 DEL–CDG
 1 stop
-14 hrs 30 min DOH
-585 kg CO2e
-+20% emissions
+9 hrs 10 min DOH
+594 kg CO2e
++22% emissions
 1st checked bag up to 25 kg free
 Partial refund for cancellationsTicket changes for a fee
 Baggage conditions apply to your entire trip. Baggage fees may be higher at the airport. Qatar Airways bag policy
@@ -3448,18 +3380,26 @@ Booking options
 How options are ranked 
 Learn more about booking options
 Book with Qatar AirwaysAirline
-₹30,861
+₹30,620
+Continue
+View options
+Book with FlightsMojo
+₹31,418
+Continue
+View options
+Book with wego
+₹31,418
 Continue
 View options
 Book with Gotogate
-₹33,670
+₹33,429
 Continue
 View options
 Prices include required taxes + fees for 1 adult. Optional charges and bag fees may apply.
 Price insights
-₹30,861 is low for Economy – ₹55,602 cheaper than usual
+₹30,620 is low for Economy – ₹55,843 cheaper than usual
 The least expensive flights for similar trips to Paris usually cost between ₹63,000–125,000. 
-₹30,861 is low
+₹30,620 is low
 ₹63,000
 ₹125,000
 Price history for these flights
@@ -3472,9 +3412,11 @@ Price history for these flights
 18 days ago
 11 days ago
 4 days...
-₹50,000
-₹37,500
-₹25,000
+₹100,000
+₹80,000
+₹60,000
+₹40,000
+₹20,000
 Language​English (United Kingdom)
 Location​India
 CurrencyINR
