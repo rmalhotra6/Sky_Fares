@@ -7506,3 +7506,5 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-12-04T07:07:00Z,2027-03-31,43893,82754,43893,,Etihad,via AUH,12,43893,Etihad (airline)
 2026-12-04T07:07:00Z,2027-04-01,26203,71036,26203,,Gulf Air,via BAH,13,26203,Travomint
 2026-12-04T07:07:00Z,2027-04-02,42439,66659,42439,,Oman Air,via MCT,12,42439,Oman Air (airline)
+2026-12-04T08:07:00Z,2027-03-28,33409,69137,33409,,Etihad,via AUH,14,33409,Etihad (airline)
+2026-12-04T08:07:00Z,2027-03-29,28182,82754,28182,,Gulf Air,via BAH,12,28182,Travomint
