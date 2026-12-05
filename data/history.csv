@@ -7811,3 +7811,7 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-12-05T06:11:00Z,2027-03-20,32296,61915,32296,,Gulf Air,via BAH,16,32296,Travomint
 2026-12-05T06:11:00Z,2027-03-21,32974,55531,32974,,Qatar Airways,via DOH,17,32974,Qatar Airways (airline)
 2026-12-05T06:11:00Z,2027-03-24,49028,,,49028,British Airways / Vueling,via LHR,2,49028,British Airways (airline)
+2026-12-05T07:11:00Z,2027-03-16,49028,,,49028,British Airways / Vueling,via LHR,3,49028,British Airways (airline)
+2026-12-05T07:11:00Z,2027-03-17,49028,,,49028,British Airways / Vueling,via LHR,2,,
+2026-12-05T07:11:00Z,2027-03-19,30753,65726,30753,,IndiGo / Qatar Airways,via DOH,11,,
+2026-12-05T07:11:00Z,2027-03-27,32974,69685,32974,49028,IndiGo / Qatar Airways,via DOH,21,,
