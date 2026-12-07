@@ -8423,3 +8423,19 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-12-07T02:17:00Z,2027-03-31,43943,99305,43943,,Etihad,via AUH,13,43943,Etihad (airline)
 2026-12-07T02:17:00Z,2027-04-01,26249,71075,26249,,Gulf Air,via BAH,13,26249,Travomint
 2026-12-07T02:17:00Z,2027-04-02,30753,54564,30753,,IndiGo / Qatar Airways,via DOH,13,30753,Qatar Airways (airline)
+2026-12-07T03:18:00Z,2027-03-15,32467,61988,32467,,Etihad,via AUH,14,32467,Etihad (airline)
+2026-12-07T03:18:00Z,2027-03-16,49028,,,49028,British Airways / Vueling,via LHR,3,49028,British Airways (airline)
+2026-12-07T03:18:00Z,2027-03-17,28228,48285,28228,49028,Gulf Air,via BAH,16,28228,Travomint
+2026-12-07T03:18:00Z,2027-03-18,30995,54564,30995,49028,Qatar Airways,via DOH,15,30995,Qatar Airways (airline)
+2026-12-07T03:18:00Z,2027-03-19,30753,61988,30753,49028,IndiGo / Qatar Airways,via DOH,13,30753,Qatar Airways (airline)
+2026-12-07T03:18:00Z,2027-03-20,62274,,,62274,British Airways / Vueling,via LHR,2,62274,British Airways (airline)
+2026-12-07T03:18:00Z,2027-03-21,32974,48285,32974,,IndiGo / Qatar Airways,via DOH,17,32974,Qatar Airways (airline)
+2026-12-07T03:18:00Z,2027-03-22,28228,54564,28228,49028,Gulf Air,via BAH,12,28228,Travomint
+2026-12-07T03:18:00Z,2027-03-23,28228,54564,28228,49028,Gulf Air,via BAH,15,28228,Travomint
+2026-12-07T03:18:00Z,2027-03-24,30995,48285,30995,,IndiGo / Qatar Airways,via DOH,14,30995,Qatar Airways (airline)
+2026-12-07T03:18:00Z,2027-03-25,30995,71075,30995,49028,Qatar Airways,via DOH,17,30995,Qatar Airways (airline)
+2026-12-07T03:18:00Z,2027-03-27,32974,69191,32974,49028,Qatar Airways,via DOH,22,32974,Qatar Airways (airline)
+2026-12-07T03:18:00Z,2027-03-28,32732,54564,32732,,IndiGo / Qatar Airways,via DOH,14,32732,Qatar Airways (airline)
+2026-12-07T03:18:00Z,2027-03-31,43943,99305,43943,,Etihad,via AUH,13,43943,Etihad (airline)
+2026-12-07T03:18:00Z,2027-04-01,26249,71075,26249,,Gulf Air,via BAH,13,26249,Travomint
+2026-12-07T03:18:00Z,2027-04-02,30753,54564,30753,,IndiGo / Qatar Airways,via DOH,13,30753,Qatar Airways (airline)
