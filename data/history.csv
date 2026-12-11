@@ -8653,3 +8653,20 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-12-10T06:52:00Z,2027-03-31,28508,99215,28508,,IndiGo / Qatar Airways,via DOH,13,28508,Qatar Airways (airline)
 2026-12-10T06:52:00Z,2027-04-01,26145,70985,26145,,Gulf Air,via BAH,13,26145,Travomint
 2026-12-10T06:52:00Z,2027-04-02,28267,54474,28267,,IndiGo / Qatar Airways,via DOH,11,28267,Qatar Airways (airline)
+2026-12-11T00:07:00Z,2027-03-15,62058,,,62058,British Airways / Vueling,via LHR,2,62058,British Airways (airline)
+2026-12-11T00:07:00Z,2027-03-16,28112,55393,28112,,Gulf Air,via BAH,18,28124,Travomint
+2026-12-11T00:07:00Z,2027-03-17,28112,54463,28112,48812,Gulf Air,via BAH,19,28124,Travomint
+2026-12-11T00:07:00Z,2027-03-18,48812,,,48812,British Airways / Vueling,via LHR,2,48812,British Airways (airline)
+2026-12-11T00:07:00Z,2027-03-19,28258,61887,28258,62058,IndiGo / Qatar Airways,via DOH,13,28258,Qatar Airways (airline)
+2026-12-11T00:07:00Z,2027-03-21,30478,54463,30478,,IndiGo / Qatar Airways,via DOH,21,30478,Qatar Airways (airline)
+2026-12-11T00:07:00Z,2027-03-23,28112,55393,28112,48812,Gulf Air,via BAH,19,28124,Travomint
+2026-12-11T00:07:00Z,2027-03-24,28499,54463,28499,48812,IndiGo / Qatar Airways,via DOH,17,28499,Qatar Airways (airline)
+2026-12-11T00:07:00Z,2027-03-25,48812,,,48812,British Airways / Vueling,via LHR,2,48812,British Airways (airline)
+2026-12-11T00:07:00Z,2027-03-26,28499,54463,28499,62058,Qatar Airways,via DOH,19,28499,Qatar Airways (airline)
+2026-12-11T00:07:00Z,2027-03-27,30478,70974,30478,48812,IndiGo / Qatar Airways,via DOH,14,30478,Qatar Airways (airline)
+2026-12-11T00:07:00Z,2027-03-28,30478,61887,30478,,IndiGo / Qatar Airways,via DOH,15,30478,Qatar Airways (airline)
+2026-12-11T00:07:00Z,2027-03-29,31138,82692,31138,,Gulf Air,via BAH,16,31150,Travomint
+2026-12-11T00:07:00Z,2027-03-30,34832,99204,34832,,Gulf Air,via BAH,17,34844,Travomint
+2026-12-11T00:07:00Z,2027-03-31,28258,125963,28258,,IndiGo / Qatar Airways,via DOH,13,28258,Qatar Airways (airline)
+2026-12-11T00:07:00Z,2027-04-01,26132,70974,26132,,Gulf Air,via BAH,14,26145,Travomint
+2026-12-11T00:07:00Z,2027-04-02,28258,54463,28258,,IndiGo / Qatar Airways,via DOH,9,28258,Qatar Airways (airline)
