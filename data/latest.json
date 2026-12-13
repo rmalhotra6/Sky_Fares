@@ -1,8 +1,8 @@
 {
- "scraped_at": "2026-12-13T00:05:00Z",
+ "scraped_at": "2026-12-13T13:26:00Z",
  "searches_ok": 38,
  "searches_failed": 0,
- "booking_status": "32 of 41 flights had booking-site prices",
+ "booking_status": "27 of 30 flights had booking-site prices",
  "watched_sites": [
   "MakeMyTrip",
   "Goibibo",
@@ -14,476 +14,67 @@
  ],
  "currency": "INR",
  "by_site": {
-  "British Airways (airline)": {
-   "price": 48857,
-   "date": "2027-03-16",
-   "airline": "British Airways / Vueling",
-   "route": "via LHR",
-   "departs": "03:20"
-  },
-  "Wego": {
+  "Kuwait Airways (airline)": {
    "price": 25082,
-   "date": "2027-03-21",
+   "date": "2027-03-17",
    "airline": "Kuwait Airways",
    "route": "via KWI",
    "departs": "03:00"
   },
-  "Kuwait Airways (airline)": {
+  "Wego": {
    "price": 25082,
-   "date": "2027-03-21",
+   "date": "2027-03-17",
    "airline": "Kuwait Airways",
    "route": "via KWI",
    "departs": "03:00"
   },
   "Gotogate": {
    "price": 27091,
-   "date": "2027-03-21",
+   "date": "2027-03-17",
    "airline": "Kuwait Airways",
    "route": "via KWI",
    "departs": "03:00"
   },
-  "Qatar Airways (airline)": {
-   "price": 28281,
-   "date": "2027-03-30",
-   "airline": "IndiGo / Qatar Airways",
-   "route": "via DOH",
-   "departs": "21:30"
-  },
   "Travomint": {
    "price": 28140,
-   "date": "2027-03-22",
+   "date": "2027-03-17",
    "airline": "Gulf Air",
    "route": "via BAH",
    "departs": "05:40"
   },
-  "Etihad (airline)": {
-   "price": 38668,
-   "date": "2027-03-26",
-   "airline": "Etihad",
-   "route": "via AUH",
-   "departs": "04:35"
+  "Qatar Airways (airline)": {
+   "price": 28281,
+   "date": "2027-03-17",
+   "airline": "IndiGo / Qatar Airways",
+   "route": "via DOH",
+   "departs": "16:20"
+  },
+  "British Airways (airline)": {
+   "price": 48857,
+   "date": "2027-03-18",
+   "airline": "British Airways / Vueling",
+   "route": "via LHR",
+   "departs": "07:30"
   },
   "Finnair (airline)": {
    "price": 42631,
-   "date": "2027-03-28",
+   "date": "2027-03-25",
    "airline": "Finnair",
    "route": "via HEL",
-   "departs": "07:40"
+   "departs": "07:50"
+  },
+  "Etihad (airline)": {
+   "price": 38668,
+   "date": "2027-03-27",
+   "airline": "Etihad",
+   "route": "via AUH",
+   "departs": "04:35"
   }
  },
  "options": {
   "2027-03-15": [],
-  "2027-03-16": [
-   {
-    "price": 48857,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 455,
-    "departs": "03:20",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 1135,
-    "flight_nos": "BA 142 + VY 8058",
-    "sites": [
-     {
-      "name": "British Airways (airline)",
-      "price": 48857
-     },
-     {
-      "name": "Wego",
-      "price": 50243
-     }
-    ]
-   },
-   {
-    "price": 50243,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 1440,
-    "departs": "10:50",
-    "arrives": "17:45",
-    "next_day": true,
-    "journey_min": 2125,
-    "flight_nos": "BA 256 + VY 8058",
-    "sites": []
-   },
-   {
-    "price": 62103,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058",
-    "sites": [
-     {
-      "name": "British Airways (airline)",
-      "price": 62103
-     },
-     {
-      "name": "Wego",
-      "price": 63489
-     }
-    ]
-   }
-  ],
+  "2027-03-16": [],
   "2027-03-17": [
-   {
-    "price": 48857,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058",
-    "sites": [
-     {
-      "name": "British Airways (airline)",
-      "price": 48857
-     },
-     {
-      "name": "Wego",
-      "price": 50243
-     }
-    ]
-   },
-   {
-    "price": 50243,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 1440,
-    "departs": "10:50",
-    "arrives": "17:45",
-    "next_day": true,
-    "journey_min": 2125,
-    "flight_nos": "BA 256 + VY 8058",
-    "sites": []
-   }
-  ],
-  "2027-03-18": [
-   {
-    "price": 48857,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058",
-    "sites": [
-     {
-      "name": "British Airways (airline)",
-      "price": 48857
-     },
-     {
-      "name": "Wego",
-      "price": 50243
-     }
-    ]
-   },
-   {
-    "price": 63489,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 1435,
-    "departs": "10:50",
-    "arrives": "17:45",
-    "next_day": true,
-    "journey_min": 2125,
-    "flight_nos": "BA 256 + VY 8058",
-    "sites": []
-   }
-  ],
-  "2027-03-19": [
-   {
-    "price": 62103,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058",
-    "sites": [
-     {
-      "name": "British Airways (airline)",
-      "price": 62103
-     },
-     {
-      "name": "Wego",
-      "price": 63489
-     }
-    ]
-   },
-   {
-    "price": 63489,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 1435,
-    "departs": "10:50",
-    "arrives": "17:45",
-    "next_day": true,
-    "journey_min": 2125,
-    "flight_nos": "BA 256 + VY 8058",
-    "sites": []
-   }
-  ],
-  "2027-03-20": [
-   {
-    "price": 62103,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058",
-    "sites": [
-     {
-      "name": "British Airways (airline)",
-      "price": 62103
-     },
-     {
-      "name": "Wego",
-      "price": 63489
-     }
-    ]
-   },
-   {
-    "price": 95074,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 1455,
-    "departs": "10:50",
-    "arrives": "18:00",
-    "next_day": true,
-    "journey_min": 2140,
-    "flight_nos": "BA 256 + VY 8058",
-    "sites": []
-   }
-  ],
-  "2027-03-21": [
-   {
-    "price": 25082,
-    "airline": "Kuwait Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "KWI",
-    "layover_min": 125,
-    "departs": "03:00",
-    "arrives": "12:45",
-    "next_day": false,
-    "journey_min": 855,
-    "flight_nos": "KU 382 + KU 167",
-    "sites": [
-     {
-      "name": "Kuwait Airways (airline)",
-      "price": 25082
-     },
-     {
-      "name": "Wego",
-      "price": 25082
-     },
-     {
-      "name": "Gotogate",
-      "price": 27091
-     }
-    ]
-   },
-   {
-    "price": 30501,
-    "airline": "Qatar Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DOH",
-    "layover_min": 1250,
-    "departs": "09:55",
-    "arrives": "13:15",
-    "next_day": true,
-    "journey_min": 1910,
-    "flight_nos": "QR 571 + QR 39",
-    "sites": [
-     {
-      "name": "Qatar Airways (airline)",
-      "price": 30501
-     },
-     {
-      "name": "Gotogate",
-      "price": 33187
-     }
-    ]
-   },
-   {
-    "price": 30501,
-    "airline": "IndiGo / Qatar Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DOH",
-    "layover_min": 840,
-    "departs": "16:20",
-    "arrives": "13:15",
-    "next_day": true,
-    "journey_min": 1525,
-    "flight_nos": "6E 1345 + QR 39",
-    "sites": [
-     {
-      "name": "Qatar Airways (airline)",
-      "price": 30501
-     },
-     {
-      "name": "Gotogate",
-      "price": 33187
-     }
-    ]
-   },
-   {
-    "price": 30501,
-    "airline": "IndiGo / Qatar Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DOH",
-    "layover_min": 945,
-    "departs": "21:40",
-    "arrives": "20:30",
-    "next_day": true,
-    "journey_min": 1640,
-    "flight_nos": "6E 1307 + QR 37"
-   },
-   {
-    "price": 36301,
-    "airline": "Oman Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "MCT",
-    "layover_min": 1245,
-    "departs": "15:50",
-    "arrives": "19:35",
-    "next_day": true,
-    "journey_min": 1935,
-    "flight_nos": "WY 246 + WY 131"
-   },
-   {
-    "price": 40794,
-    "airline": "Emirates",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DXB",
-    "layover_min": 795,
-    "departs": "16:15",
-    "arrives": "12:25",
-    "next_day": true,
-    "journey_min": 1480,
-    "flight_nos": "EK 517 + EK 73"
-   },
-   {
-    "price": 41129,
-    "airline": "Finnair",
-    "to": "CDG",
-    "stops": 1,
-    "via": "HEL",
-    "layover_min": 115,
-    "departs": "07:50",
-    "arrives": "18:15",
-    "next_day": false,
-    "journey_min": 895,
-    "flight_nos": "AY 122 + AY 1577"
-   },
-   {
-    "price": 44172,
-    "airline": "Turkish Airlines",
-    "to": "CDG",
-    "stops": 1,
-    "via": "IST",
-    "layover_min": 75,
-    "departs": "06:55",
-    "arrives": "14:30",
-    "next_day": false,
-    "journey_min": 725,
-    "flight_nos": "TK 717 + TK 1825"
-   },
-   {
-    "price": 54486,
-    "airline": "Air India",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "12:25",
-    "arrives": "19:05",
-    "next_day": false,
-    "journey_min": 670,
-    "flight_nos": "AI 143"
-   },
-   {
-    "price": 55425,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "01:25",
-    "arrives": "06:40",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AF 225"
-   },
-   {
-    "price": 55425,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "05:10",
-    "arrives": "10:20",
-    "next_day": false,
-    "journey_min": 580,
-    "flight_nos": "AF 215"
-   },
-   {
-    "price": 85817,
-    "airline": "Lufthansa",
-    "to": "CDG",
-    "stops": 1,
-    "via": "FRA",
-    "layover_min": 70,
-    "departs": "03:35",
-    "arrives": "10:20",
-    "next_day": false,
-    "journey_min": 675,
-    "flight_nos": "LH 761 + LH 1044"
-   }
-  ],
-  "2027-03-22": [
    {
     "price": 25082,
     "airline": "Kuwait Airways",
@@ -531,40 +122,257 @@
     ]
    },
    {
-    "price": 28522,
+    "price": 28281,
     "airline": "IndiGo / Qatar Airways",
     "to": "CDG",
     "stops": 1,
     "via": "DOH",
-    "layover_min": 840,
+    "layover_min": 440,
     "departs": "16:20",
-    "arrives": "13:15",
+    "arrives": "06:35",
     "next_day": true,
-    "journey_min": 1525,
-    "flight_nos": "6E 1345 + QR 39",
+    "journey_min": 1125,
+    "flight_nos": "6E 1345 + QR 41",
     "sites": [
      {
       "name": "Qatar Airways (airline)",
-      "price": 28522
+      "price": 28281
+     },
+     {
+      "name": "Wego",
+      "price": 28953
      },
      {
       "name": "Gotogate",
-      "price": 31203
+      "price": 30962
      }
     ]
    },
    {
-    "price": 30782,
+    "price": 28281,
+    "airline": "IndiGo / Qatar Airways",
+    "to": "CDG",
+    "stops": 1,
+    "via": "DOH",
+    "layover_min": 510,
+    "departs": "21:40",
+    "arrives": "13:15",
+    "next_day": true,
+    "journey_min": 1205,
+    "flight_nos": "6E 1307 + QR 39"
+   },
+   {
+    "price": 39140,
+    "airline": "Gulf Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "BAH",
+    "layover_min": 85,
+    "departs": "21:35",
+    "arrives": "06:45",
+    "next_day": true,
+    "journey_min": 820,
+    "flight_nos": "GF 135 + GF 19"
+   },
+   {
+    "price": 41129,
+    "airline": "Finnair",
+    "to": "CDG",
+    "stops": 1,
+    "via": "HEL",
+    "layover_min": 115,
+    "departs": "07:50",
+    "arrives": "18:15",
+    "next_day": false,
+    "journey_min": 895,
+    "flight_nos": "AY 122 + AY 1577"
+   },
+   {
+    "price": 49667,
+    "airline": "Emirates",
+    "to": "CDG",
+    "stops": 1,
+    "via": "DXB",
+    "layover_min": 105,
+    "departs": "10:35",
+    "arrives": "19:25",
+    "next_day": false,
+    "journey_min": 800,
+    "flight_nos": "EK 511 + EK 75"
+   },
+   {
+    "price": 50260,
     "airline": "Etihad",
     "to": "CDG",
     "stops": 1,
     "via": "AUH",
-    "layover_min": 430,
-    "departs": "04:35",
+    "layover_min": 85,
+    "departs": "10:10",
     "arrives": "18:35",
     "next_day": false,
-    "journey_min": 1110,
-    "flight_nos": "EY 219 + EY 33"
+    "journey_min": 775,
+    "flight_nos": "EY 213 + EY 33"
+   },
+   {
+    "price": 54486,
+    "airline": "Air India",
+    "to": "CDG",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "12:25",
+    "arrives": "19:05",
+    "next_day": false,
+    "journey_min": 670,
+    "flight_nos": "AI 143"
+   },
+   {
+    "price": 66114,
+    "airline": "Air France",
+    "to": "CDG",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "05:10",
+    "arrives": "10:20",
+    "next_day": false,
+    "journey_min": 580,
+    "flight_nos": "AF 215"
+   },
+   {
+    "price": 74597,
+    "airline": "Lufthansa",
+    "to": "CDG",
+    "stops": 1,
+    "via": "FRA",
+    "layover_min": 70,
+    "departs": "03:35",
+    "arrives": "10:20",
+    "next_day": false,
+    "journey_min": 675,
+    "flight_nos": "LH 761 + LH 1044"
+   }
+  ],
+  "2027-03-18": [
+   {
+    "price": 48857,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 200,
+    "departs": "07:30",
+    "arrives": "17:45",
+    "next_day": false,
+    "journey_min": 885,
+    "flight_nos": "BA 136 + VY 8058",
+    "sites": [
+     {
+      "name": "British Airways (airline)",
+      "price": 48857
+     },
+     {
+      "name": "Wego",
+      "price": 50243
+     }
+    ]
+   },
+   {
+    "price": 63489,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 1435,
+    "departs": "10:50",
+    "arrives": "17:45",
+    "next_day": true,
+    "journey_min": 2125,
+    "flight_nos": "BA 256 + VY 8058",
+    "sites": []
+   }
+  ],
+  "2027-03-19": [
+   {
+    "price": 25082,
+    "airline": "Kuwait Airways",
+    "to": "CDG",
+    "stops": 1,
+    "via": "KWI",
+    "layover_min": 125,
+    "departs": "03:00",
+    "arrives": "12:45",
+    "next_day": false,
+    "journey_min": 855,
+    "flight_nos": "KU 382 + KU 167",
+    "sites": [
+     {
+      "name": "Kuwait Airways (airline)",
+      "price": 25082
+     },
+     {
+      "name": "Wego",
+      "price": 25082
+     },
+     {
+      "name": "Gotogate",
+      "price": 27091
+     }
+    ]
+   },
+   {
+    "price": 28281,
+    "airline": "IndiGo / Qatar Airways",
+    "to": "CDG",
+    "stops": 1,
+    "via": "DOH",
+    "layover_min": 440,
+    "departs": "16:20",
+    "arrives": "06:35",
+    "next_day": true,
+    "journey_min": 1125,
+    "flight_nos": "6E 1345 + QR 41",
+    "sites": [
+     {
+      "name": "Qatar Airways (airline)",
+      "price": 28281
+     },
+     {
+      "name": "Wego",
+      "price": 28953
+     },
+     {
+      "name": "Gotogate",
+      "price": 30962
+     }
+    ]
+   },
+   {
+    "price": 28281,
+    "airline": "IndiGo / Qatar Airways",
+    "to": "CDG",
+    "stops": 1,
+    "via": "DOH",
+    "layover_min": 510,
+    "departs": "21:40",
+    "arrives": "13:15",
+    "next_day": true,
+    "journey_min": 1205,
+    "flight_nos": "6E 1307 + QR 39",
+    "sites": [
+     {
+      "name": "Qatar Airways (airline)",
+      "price": 28281
+     },
+     {
+      "name": "Wego",
+      "price": 28953
+     },
+     {
+      "name": "Gotogate",
+      "price": 30962
+     }
+    ]
    },
    {
     "price": 38025,
@@ -580,7 +388,33 @@
     "flight_nos": "WY 242 + WY 131"
    },
    {
-    "price": 38668,
+    "price": 39140,
+    "airline": "Gulf Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "BAH",
+    "layover_min": 85,
+    "departs": "21:35",
+    "arrives": "06:45",
+    "next_day": true,
+    "journey_min": 820,
+    "flight_nos": "GF 135 + GF 19"
+   },
+   {
+    "price": 41129,
+    "airline": "Finnair",
+    "to": "CDG",
+    "stops": 1,
+    "via": "HEL",
+    "layover_min": 115,
+    "departs": "07:50",
+    "arrives": "18:15",
+    "next_day": false,
+    "journey_min": 895,
+    "flight_nos": "AY 122 + AY 1577"
+   },
+   {
+    "price": 50260,
     "airline": "Etihad",
     "to": "CDG",
     "stops": 1,
@@ -593,30 +427,255 @@
     "flight_nos": "EY 213 + EY 33"
    },
    {
-    "price": 38747,
-    "airline": "Emirates",
+    "price": 61910,
+    "airline": "Air India",
     "to": "CDG",
-    "stops": 1,
-    "via": "DXB",
-    "layover_min": 105,
-    "departs": "10:35",
-    "arrives": "19:25",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "12:25",
+    "arrives": "19:05",
     "next_day": false,
-    "journey_min": 800,
-    "flight_nos": "EK 511 + EK 75"
+    "journey_min": 670,
+    "flight_nos": "AI 143"
    },
    {
-    "price": 39140,
+    "price": 62103,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 200,
+    "departs": "07:30",
+    "arrives": "17:45",
+    "next_day": false,
+    "journey_min": 885,
+    "flight_nos": "BA 136 + VY 8058"
+   },
+   {
+    "price": 63489,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 1435,
+    "departs": "10:50",
+    "arrives": "17:45",
+    "next_day": true,
+    "journey_min": 2125,
+    "flight_nos": "BA 256 + VY 8058"
+   },
+   {
+    "price": 67600,
+    "airline": "Air France",
+    "to": "CDG",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "05:10",
+    "arrives": "10:20",
+    "next_day": false,
+    "journey_min": 580,
+    "flight_nos": "AF 215"
+   },
+   {
+    "price": 85817,
+    "airline": "Lufthansa",
+    "to": "CDG",
+    "stops": 1,
+    "via": "FRA",
+    "layover_min": 70,
+    "departs": "03:35",
+    "arrives": "10:20",
+    "next_day": false,
+    "journey_min": 675,
+    "flight_nos": "LH 761 + LH 1044"
+   },
+   {
+    "price": 97724,
+    "airline": "Air France",
+    "to": "CDG",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "01:25",
+    "arrives": "06:40",
+    "next_day": false,
+    "journey_min": 585,
+    "flight_nos": "AF 225"
+   }
+  ],
+  "2027-03-20": [
+   {
+    "price": 62103,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 200,
+    "departs": "07:30",
+    "arrives": "17:45",
+    "next_day": false,
+    "journey_min": 885,
+    "flight_nos": "BA 136 + VY 8058",
+    "sites": [
+     {
+      "name": "British Airways (airline)",
+      "price": 62103
+     },
+     {
+      "name": "Wego",
+      "price": 63489
+     }
+    ]
+   },
+   {
+    "price": 95074,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 1455,
+    "departs": "10:50",
+    "arrives": "18:00",
+    "next_day": true,
+    "journey_min": 2140,
+    "flight_nos": "BA 256 + VY 8058",
+    "sites": []
+   }
+  ],
+  "2027-03-21": [
+   {
+    "price": 90542,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 215,
+    "departs": "07:30",
+    "arrives": "18:00",
+    "next_day": false,
+    "journey_min": 900,
+    "flight_nos": "BA 136 + VY 8058",
+    "sites": [
+     {
+      "name": "British Airways (airline)",
+      "price": 90542
+     },
+     {
+      "name": "Wego",
+      "price": 92648
+     }
+    ]
+   }
+  ],
+  "2027-03-22": [
+   {
+    "price": 25082,
+    "airline": "Kuwait Airways",
+    "to": "CDG",
+    "stops": 1,
+    "via": "KWI",
+    "layover_min": 125,
+    "departs": "03:00",
+    "arrives": "12:45",
+    "next_day": false,
+    "journey_min": 855,
+    "flight_nos": "KU 382 + KU 167",
+    "sites": [
+     {
+      "name": "Kuwait Airways (airline)",
+      "price": 25082
+     },
+     {
+      "name": "Wego",
+      "price": 25082
+     },
+     {
+      "name": "Gotogate",
+      "price": 27091
+     }
+    ]
+   },
+   {
+    "price": 28140,
     "airline": "Gulf Air",
     "to": "CDG",
     "stops": 1,
     "via": "BAH",
-    "layover_min": 85,
-    "departs": "21:35",
+    "layover_min": 1040,
+    "departs": "05:40",
     "arrives": "06:45",
     "next_day": true,
-    "journey_min": 820,
-    "flight_nos": "GF 135 + GF 19"
+    "journey_min": 1775,
+    "flight_nos": "GF 131 + GF 19",
+    "sites": []
+   },
+   {
+    "price": 28281,
+    "airline": "IndiGo / Qatar Airways",
+    "to": "CDG",
+    "stops": 1,
+    "via": "DOH",
+    "layover_min": 510,
+    "departs": "21:40",
+    "arrives": "13:15",
+    "next_day": true,
+    "journey_min": 1205,
+    "flight_nos": "6E 1307 + QR 39",
+    "sites": [
+     {
+      "name": "Qatar Airways (airline)",
+      "price": 28281
+     },
+     {
+      "name": "Wego",
+      "price": 28953
+     },
+     {
+      "name": "Gotogate",
+      "price": 30962
+     }
+    ]
+   },
+   {
+    "price": 34147,
+    "airline": "Etihad",
+    "to": "CDG",
+    "stops": 1,
+    "via": "AUH",
+    "layover_min": 430,
+    "departs": "04:35",
+    "arrives": "18:35",
+    "next_day": false,
+    "journey_min": 1110,
+    "flight_nos": "EY 219 + EY 33"
+   },
+   {
+    "price": 41129,
+    "airline": "Finnair",
+    "to": "CDG",
+    "stops": 1,
+    "via": "HEL",
+    "layover_min": 115,
+    "departs": "07:50",
+    "arrives": "18:15",
+    "next_day": false,
+    "journey_min": 895,
+    "flight_nos": "AY 122 + AY 1577"
+   },
+   {
+    "price": 42430,
+    "airline": "Oman Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "MCT",
+    "layover_min": 165,
+    "departs": "09:50",
+    "arrives": "19:35",
+    "next_day": false,
+    "journey_min": 855,
+    "flight_nos": "WY 242 + WY 131"
    },
    {
     "price": 48207,
@@ -671,7 +730,7 @@
     "flight_nos": "AF 215"
    },
    {
-    "price": 85817,
+    "price": 74597,
     "airline": "Lufthansa",
     "to": "CDG",
     "stops": 1,
@@ -685,45 +744,6 @@
    }
   ],
   "2027-03-23": [
-   {
-    "price": 48857,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058",
-    "sites": [
-     {
-      "name": "British Airways (airline)",
-      "price": 48857
-     },
-     {
-      "name": "Wego",
-      "price": 50243
-     }
-    ]
-   },
-   {
-    "price": 50243,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 1440,
-    "departs": "10:50",
-    "arrives": "17:45",
-    "next_day": true,
-    "journey_min": 2125,
-    "flight_nos": "BA 256 + VY 8058",
-    "sites": []
-   }
-  ],
-  "2027-03-24": [
    {
     "price": 25082,
     "airline": "Kuwait Airways",
@@ -752,40 +772,63 @@
     ]
    },
    {
-    "price": 28522,
-    "airline": "IndiGo / Qatar Airways",
+    "price": 28140,
+    "airline": "Gulf Air",
     "to": "CDG",
     "stops": 1,
-    "via": "DOH",
-    "layover_min": 840,
-    "departs": "16:20",
-    "arrives": "13:15",
+    "via": "BAH",
+    "layover_min": 1040,
+    "departs": "05:40",
+    "arrives": "06:45",
     "next_day": true,
-    "journey_min": 1525,
-    "flight_nos": "6E 1345 + QR 39",
+    "journey_min": 1775,
+    "flight_nos": "GF 131 + GF 19",
     "sites": [
      {
-      "name": "Qatar Airways (airline)",
-      "price": 28522
-     },
-     {
-      "name": "Gotogate",
-      "price": 31203
+      "name": "Travomint",
+      "price": 28140
      }
     ]
    },
    {
-    "price": 36301,
-    "airline": "Oman Air",
+    "price": 28281,
+    "airline": "IndiGo / Qatar Airways",
     "to": "CDG",
     "stops": 1,
-    "via": "MCT",
-    "layover_min": 1245,
-    "departs": "15:50",
-    "arrives": "19:35",
+    "via": "DOH",
+    "layover_min": 510,
+    "departs": "21:40",
+    "arrives": "13:15",
     "next_day": true,
-    "journey_min": 1935,
-    "flight_nos": "WY 246 + WY 131"
+    "journey_min": 1205,
+    "flight_nos": "6E 1307 + QR 39",
+    "sites": [
+     {
+      "name": "Qatar Airways (airline)",
+      "price": 28281
+     },
+     {
+      "name": "Wego",
+      "price": 28953
+     },
+     {
+      "name": "Gotogate",
+      "price": 30962
+     }
+    ]
+   },
+   {
+    "price": 32809,
+    "airline": "Gulf Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "BAH",
+    "layover_min": 85,
+    "departs": "21:35",
+    "arrives": "06:45",
+    "next_day": true,
+    "journey_min": 820,
+    "flight_nos": "GF 135 + GF 19"
    },
    {
     "price": 41129,
@@ -806,25 +849,25 @@
     "to": "CDG",
     "stops": 1,
     "via": "AUH",
-    "layover_min": 430,
-    "departs": "04:35",
+    "layover_min": 85,
+    "departs": "10:10",
     "arrives": "18:35",
     "next_day": false,
-    "journey_min": 1110,
-    "flight_nos": "EY 219 + EY 33"
+    "journey_min": 775,
+    "flight_nos": "EY 213 + EY 33"
    },
    {
-    "price": 46780,
-    "airline": "Saudia",
+    "price": 46726,
+    "airline": "Etihad",
     "to": "CDG",
     "stops": 1,
-    "via": "JED",
-    "layover_min": 505,
-    "departs": "20:05",
+    "via": "AUH",
+    "layover_min": 65,
+    "departs": "04:35",
     "arrives": "12:25",
-    "next_day": true,
-    "journey_min": 1250,
-    "flight_nos": "SV 759 + SV 127"
+    "next_day": false,
+    "journey_min": 740,
+    "flight_nos": "EY 219 + EY 35"
    },
    {
     "price": 48857,
@@ -853,7 +896,20 @@
     "flight_nos": "BA 256 + VY 8058"
    },
    {
-    "price": 54486,
+    "price": 55425,
+    "airline": "Air France",
+    "to": "CDG",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "09:45",
+    "arrives": "15:00",
+    "next_day": false,
+    "journey_min": 585,
+    "flight_nos": "AF 225"
+   },
+   {
+    "price": 70997,
     "airline": "Air India",
     "to": "CDG",
     "stops": 0,
@@ -864,19 +920,6 @@
     "next_day": false,
     "journey_min": 670,
     "flight_nos": "AI 143"
-   },
-   {
-    "price": 69579,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "05:10",
-    "arrives": "10:20",
-    "next_day": false,
-    "journey_min": 580,
-    "flight_nos": "AF 215"
    },
    {
     "price": 74597,
@@ -890,8 +933,22 @@
     "next_day": false,
     "journey_min": 675,
     "flight_nos": "LH 761 + LH 1044"
+   },
+   {
+    "price": 79354,
+    "airline": "Air France",
+    "to": "CDG",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "05:10",
+    "arrives": "10:20",
+    "next_day": false,
+    "journey_min": 580,
+    "flight_nos": "AF 215"
    }
   ],
+  "2027-03-24": [],
   "2027-03-25": [
    {
     "price": 25082,
@@ -955,20 +1012,16 @@
     "next_day": false,
     "journey_min": 895,
     "flight_nos": "AY 122 + AY 1577",
-    "sites": []
-   },
-   {
-    "price": 41508,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 1040,
-    "departs": "05:40",
-    "arrives": "06:45",
-    "next_day": true,
-    "journey_min": 1775,
-    "flight_nos": "GF 131 + GF 19"
+    "sites": [
+     {
+      "name": "Finnair (airline)",
+      "price": 42631
+     },
+     {
+      "name": "Travomint",
+      "price": 53216
+     }
+    ]
    },
    {
     "price": 42430,
@@ -984,45 +1037,6 @@
     "flight_nos": "WY 242 + WY 131"
    },
    {
-    "price": 44747,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 430,
-    "departs": "04:35",
-    "arrives": "18:35",
-    "next_day": false,
-    "journey_min": 1110,
-    "flight_nos": "EY 219 + EY 33"
-   },
-   {
-    "price": 48857,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058"
-   },
-   {
-    "price": 49667,
-    "airline": "Emirates",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DXB",
-    "layover_min": 105,
-    "departs": "10:35",
-    "arrives": "19:25",
-    "next_day": false,
-    "journey_min": 800,
-    "flight_nos": "EK 511 + EK 75"
-   },
-   {
     "price": 52039,
     "airline": "Gulf Air",
     "to": "CDG",
@@ -1036,20 +1050,33 @@
     "flight_nos": "GF 135 + GF 19"
    },
    {
-    "price": 63489,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
+    "price": 54386,
+    "airline": "Etihad",
+    "to": "CDG",
     "stops": 1,
-    "via": "LHR",
-    "layover_min": 1435,
-    "departs": "10:50",
-    "arrives": "17:45",
-    "next_day": true,
-    "journey_min": 2125,
-    "flight_nos": "BA 256 + VY 8058"
+    "via": "AUH",
+    "layover_min": 85,
+    "departs": "10:10",
+    "arrives": "18:35",
+    "next_day": false,
+    "journey_min": 775,
+    "flight_nos": "EY 213 + EY 33"
    },
    {
-    "price": 70072,
+    "price": 56365,
+    "airline": "Etihad",
+    "to": "CDG",
+    "stops": 1,
+    "via": "AUH",
+    "layover_min": 65,
+    "departs": "04:35",
+    "arrives": "12:25",
+    "next_day": false,
+    "journey_min": 740,
+    "flight_nos": "EY 219 + EY 35"
+   },
+   {
+    "price": 69579,
     "airline": "Air France",
     "to": "CDG",
     "stops": 0,
@@ -1090,6 +1117,31 @@
   ],
   "2027-03-26": [
    {
+    "price": 62103,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 200,
+    "departs": "07:30",
+    "arrives": "17:45",
+    "next_day": false,
+    "journey_min": 885,
+    "flight_nos": "BA 136 + VY 8058",
+    "sites": [
+     {
+      "name": "British Airways (airline)",
+      "price": 62103
+     },
+     {
+      "name": "Wego",
+      "price": 63489
+     }
+    ]
+   }
+  ],
+  "2027-03-27": [
+   {
     "price": 25082,
     "airline": "Kuwait Airways",
     "to": "CDG",
@@ -1113,6 +1165,33 @@
      {
       "name": "Gotogate",
       "price": 27091
+     }
+    ]
+   },
+   {
+    "price": 30260,
+    "airline": "IndiGo / Qatar Airways",
+    "to": "CDG",
+    "stops": 1,
+    "via": "DOH",
+    "layover_min": 500,
+    "departs": "21:40",
+    "arrives": "14:25",
+    "next_day": true,
+    "journey_min": 1215,
+    "flight_nos": "6E 1307 + QR 39",
+    "sites": [
+     {
+      "name": "Qatar Airways (airline)",
+      "price": 30260
+     },
+     {
+      "name": "Wego",
+      "price": 30937
+     },
+     {
+      "name": "Gotogate",
+      "price": 32946
      }
     ]
    },
@@ -1144,95 +1223,59 @@
     ]
    },
    {
-    "price": 38668,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 820,
-    "departs": "22:05",
-    "arrives": "18:35",
-    "next_day": true,
-    "journey_min": 1500,
-    "flight_nos": "EY 217 + EY 33",
-    "sites": [
-     {
-      "name": "Etihad (airline)",
-      "price": 38668
-     },
-     {
-      "name": "Gotogate",
-      "price": 40677
-     }
-    ]
-   },
-   {
-    "price": 39453,
+    "price": 41432,
     "airline": "IndiGo / Qatar Airways",
     "to": "CDG",
     "stops": 1,
     "via": "DOH",
-    "layover_min": 440,
+    "layover_min": 415,
     "departs": "16:20",
-    "arrives": "06:35",
+    "arrives": "07:30",
     "next_day": true,
-    "journey_min": 1125,
+    "journey_min": 1120,
     "flight_nos": "6E 1345 + QR 41"
    },
    {
-    "price": 41129,
+    "price": 44747,
+    "airline": "Etihad",
+    "to": "CDG",
+    "stops": 1,
+    "via": "AUH",
+    "layover_min": 85,
+    "departs": "10:10",
+    "arrives": "18:35",
+    "next_day": false,
+    "journey_min": 775,
+    "flight_nos": "EY 213 + EY 33"
+   },
+   {
+    "price": 45797,
     "airline": "Finnair",
     "to": "CDG",
     "stops": 1,
     "via": "HEL",
-    "layover_min": 115,
+    "layover_min": 380,
     "departs": "07:50",
-    "arrives": "18:15",
+    "arrives": "22:40",
     "next_day": false,
-    "journey_min": 895,
-    "flight_nos": "AY 122 + AY 1577"
+    "journey_min": 1160,
+    "flight_nos": "AY 122 + AY 1581"
    },
    {
-    "price": 41508,
-    "airline": "Gulf Air",
+    "price": 46780,
+    "airline": "Saudia",
     "to": "CDG",
     "stops": 1,
-    "via": "BAH",
-    "layover_min": 1040,
-    "departs": "05:40",
-    "arrives": "06:45",
+    "via": "JED",
+    "layover_min": 545,
+    "departs": "20:05",
+    "arrives": "13:55",
     "next_day": true,
-    "journey_min": 1775,
-    "flight_nos": "GF 131 + GF 19"
+    "journey_min": 1280,
+    "flight_nos": "SV 759 + SV 127"
    },
    {
-    "price": 42430,
-    "airline": "Oman Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "MCT",
-    "layover_min": 165,
-    "departs": "09:50",
-    "arrives": "19:35",
-    "next_day": false,
-    "journey_min": 855,
-    "flight_nos": "WY 242 + WY 131"
-   },
-   {
-    "price": 52039,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 85,
-    "departs": "21:35",
-    "arrives": "06:45",
-    "next_day": true,
-    "journey_min": 820,
-    "flight_nos": "GF 135 + GF 19"
-   },
-   {
-    "price": 54486,
+    "price": 70997,
     "airline": "Air India",
     "to": "CDG",
     "stops": 0,
@@ -1245,7 +1288,7 @@
     "flight_nos": "AI 143"
    },
    {
-    "price": 59725,
+    "price": 74656,
     "airline": "Air France",
     "to": "CDG",
     "stops": 0,
@@ -1258,20 +1301,7 @@
     "flight_nos": "AF 215"
    },
    {
-    "price": 62103,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058"
-   },
-   {
-    "price": 74597,
+    "price": 85817,
     "airline": "Lufthansa",
     "to": "CDG",
     "stops": 1,
@@ -1282,422 +1312,12 @@
     "next_day": false,
     "journey_min": 675,
     "flight_nos": "LH 761 + LH 1044"
-   },
-   {
-    "price": 86505,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "01:25",
-    "arrives": "06:40",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AF 225"
    }
   ],
-  "2027-03-27": [
-   {
-    "price": 48857,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 200,
-    "departs": "07:30",
-    "arrives": "17:45",
-    "next_day": false,
-    "journey_min": 885,
-    "flight_nos": "BA 136 + VY 8058",
-    "sites": []
-   }
-  ],
-  "2027-03-28": [
-   {
-    "price": 25082,
-    "airline": "Kuwait Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "KWI",
-    "layover_min": 145,
-    "departs": "03:00",
-    "arrives": "13:35",
-    "next_day": false,
-    "journey_min": 845,
-    "flight_nos": "KU 382 + KU 167",
-    "sites": [
-     {
-      "name": "Kuwait Airways (airline)",
-      "price": 25082
-     },
-     {
-      "name": "Wego",
-      "price": 25082
-     },
-     {
-      "name": "Gotogate",
-      "price": 27091
-     }
-    ]
-   },
-   {
-    "price": 30260,
-    "airline": "IndiGo / Qatar Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DOH",
-    "layover_min": 550,
-    "departs": "21:30",
-    "arrives": "14:25",
-    "next_day": true,
-    "journey_min": 1225,
-    "flight_nos": "6E 1307 + QR 39",
-    "sites": [
-     {
-      "name": "Qatar Airways (airline)",
-      "price": 30260
-     },
-     {
-      "name": "Wego",
-      "price": 30937
-     },
-     {
-      "name": "Gotogate",
-      "price": 32946
-     }
-    ]
-   },
-   {
-    "price": 41129,
-    "airline": "Finnair",
-    "to": "CDG",
-    "stops": 1,
-    "via": "HEL",
-    "layover_min": 105,
-    "departs": "07:40",
-    "arrives": "18:15",
-    "next_day": false,
-    "journey_min": 845,
-    "flight_nos": "AY 122 + AY 1577",
-    "sites": [
-     {
-      "name": "Finnair (airline)",
-      "price": 42631
-     },
-     {
-      "name": "Travomint",
-      "price": 53216
-     }
-    ]
-   },
-   {
-    "price": 45739,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 200,
-    "departs": "21:15",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 850,
-    "flight_nos": "EY 217 + EY 31"
-   },
-   {
-    "price": 46726,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 80,
-    "departs": "04:50",
-    "arrives": "14:00",
-    "next_day": false,
-    "journey_min": 760,
-    "flight_nos": "EY 219 + EY 35"
-   },
-   {
-    "price": 51877,
-    "airline": "EgyptAir",
-    "to": "CDG",
-    "stops": 1,
-    "via": "CAI",
-    "layover_min": 70,
-    "departs": "12:00",
-    "arrives": "21:05",
-    "next_day": false,
-    "journey_min": 755,
-    "flight_nos": "MS 974 + MS 801"
-   },
-   {
-    "price": 53439,
-    "airline": "Oman Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "MCT",
-    "layover_min": 205,
-    "departs": "08:55",
-    "arrives": "19:45",
-    "next_day": false,
-    "journey_min": 860,
-    "flight_nos": "WY 242 + WY 131"
-   },
-   {
-    "price": 61910,
-    "airline": "Air India",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "13:00",
-    "arrives": "19:15",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AI 143"
-   },
-   {
-    "price": 70997,
-    "airline": "Air India",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "05:00",
-    "arrives": "11:15",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AI 147"
-   },
-   {
-    "price": 79354,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "01:25",
-    "arrives": "07:40",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AF 225"
-   },
-   {
-    "price": 90710,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "05:10",
-    "arrives": "11:20",
-    "next_day": false,
-    "journey_min": 580,
-    "flight_nos": "AF 215"
-   },
-   {
-    "price": 95900,
-    "airline": "Turkish Airlines",
-    "to": "CDG",
-    "stops": 1,
-    "via": "IST",
-    "layover_min": 60,
-    "departs": "07:00",
-    "arrives": "15:05",
-    "next_day": false,
-    "journey_min": 695,
-    "flight_nos": "TK 717 + TK 1825"
-   }
-  ],
-  "2027-03-29": [
-   {
-    "price": 25082,
-    "airline": "Kuwait Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "KWI",
-    "layover_min": 190,
-    "departs": "03:00",
-    "arrives": "13:35",
-    "next_day": false,
-    "journey_min": 845,
-    "flight_nos": "KU 382 + KU 167",
-    "sites": [
-     {
-      "name": "Kuwait Airways (airline)",
-      "price": 25082
-     },
-     {
-      "name": "Wego",
-      "price": 25082
-     },
-     {
-      "name": "Gotogate",
-      "price": 27091
-     }
-    ]
-   },
-   {
-    "price": 28140,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 1125,
-    "departs": "04:55",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 1830,
-    "flight_nos": "GF 131 + GF 19",
-    "sites": [
-     {
-      "name": "Travomint",
-      "price": 28140
-     }
-    ]
-   },
-   {
-    "price": 41129,
-    "airline": "Finnair",
-    "to": "CDG",
-    "stops": 1,
-    "via": "HEL",
-    "layover_min": 105,
-    "departs": "07:40",
-    "arrives": "18:15",
-    "next_day": false,
-    "journey_min": 845,
-    "flight_nos": "AY 122 + AY 1577",
-    "sites": [
-     {
-      "name": "Finnair (airline)",
-      "price": 42631
-     },
-     {
-      "name": "Travomint",
-      "price": 53216
-     }
-    ]
-   },
-   {
-    "price": 52039,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 110,
-    "departs": "21:50",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 815,
-    "flight_nos": "GF 135 + GF 19"
-   },
-   {
-    "price": 53439,
-    "airline": "Oman Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "MCT",
-    "layover_min": 205,
-    "departs": "08:55",
-    "arrives": "19:45",
-    "next_day": false,
-    "journey_min": 860,
-    "flight_nos": "WY 242 + WY 131"
-   },
-   {
-    "price": 55130,
-    "airline": "LOT",
-    "to": "CDG",
-    "stops": 1,
-    "via": "WAW",
-    "layover_min": 225,
-    "departs": "08:00",
-    "arrives": "18:50",
-    "next_day": false,
-    "journey_min": 860,
-    "flight_nos": "LO 72 + LO 335"
-   },
-   {
-    "price": 55373,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 200,
-    "departs": "21:15",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 850,
-    "flight_nos": "EY 217 + EY 31"
-   },
-   {
-    "price": 56365,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 80,
-    "departs": "04:50",
-    "arrives": "14:00",
-    "next_day": false,
-    "journey_min": 760,
-    "flight_nos": "EY 219 + EY 35"
-   },
-   {
-    "price": 82715,
-    "airline": "Air India",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "13:00",
-    "arrives": "19:15",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AI 143"
-   },
-   {
-    "price": 84646,
-    "airline": "SWISS",
-    "to": "CDG",
-    "stops": 1,
-    "via": "ZRH",
-    "layover_min": 65,
-    "departs": "01:05",
-    "arrives": "08:55",
-    "next_day": false,
-    "journey_min": 680,
-    "flight_nos": "LX 147 + LX 632"
-   },
-   {
-    "price": 84815,
-    "airline": "Air India",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "05:00",
-    "arrives": "11:15",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AI 147"
-   },
-   {
-    "price": 105352,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "02:40",
-    "arrives": "08:20",
-    "next_day": false,
-    "journey_min": 550,
-    "flight_nos": "AF 283"
-   }
-  ],
-  "2027-03-30": [
+  "2027-03-28": [],
+  "2027-03-29": [],
+  "2027-03-30": [],
+  "2027-03-31": [
    {
     "price": 25082,
     "airline": "Kuwait Airways",
@@ -1753,21 +1373,29 @@
     ]
    },
    {
-    "price": 31166,
-    "airline": "Gulf Air",
+    "price": 40647,
+    "airline": "Etihad",
     "to": "CDG",
     "stops": 1,
-    "via": "BAH",
-    "layover_min": 1125,
-    "departs": "04:55",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 1830,
-    "flight_nos": "GF 131 + GF 19",
+    "via": "AUH",
+    "layover_min": 80,
+    "departs": "04:50",
+    "arrives": "14:00",
+    "next_day": false,
+    "journey_min": 760,
+    "flight_nos": "EY 219 + EY 35",
     "sites": [
      {
-      "name": "Travomint",
-      "price": 31166
+      "name": "Etihad (airline)",
+      "price": 40647
+     },
+     {
+      "name": "Wego",
+      "price": 40647
+     },
+     {
+      "name": "Gotogate",
+      "price": 42656
      }
     ]
    },
@@ -1785,43 +1413,30 @@
     "flight_nos": "AY 122 + AY 1577"
    },
    {
+    "price": 42193,
+    "airline": "Turkish Airlines",
+    "to": "CDG",
+    "stops": 1,
+    "via": "IST",
+    "layover_min": 280,
+    "departs": "06:20",
+    "arrives": "18:00",
+    "next_day": false,
+    "journey_min": 910,
+    "flight_nos": "TK 717 + TK 1827"
+   },
+   {
     "price": 50190,
     "airline": "LOT",
     "to": "CDG",
     "stops": 1,
     "via": "WAW",
-    "layover_min": 220,
+    "layover_min": 225,
     "departs": "08:00",
     "arrives": "18:50",
     "next_day": false,
     "journey_min": 860,
     "flight_nos": "LO 72 + LO 335"
-   },
-   {
-    "price": 52039,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 110,
-    "departs": "21:50",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 815,
-    "flight_nos": "GF 135 + GF 19"
-   },
-   {
-    "price": 53439,
-    "airline": "Oman Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "MCT",
-    "layover_min": 205,
-    "departs": "08:55",
-    "arrives": "19:45",
-    "next_day": false,
-    "journey_min": 860,
-    "flight_nos": "WY 242 + WY 131"
    },
    {
     "price": 55373,
@@ -1837,7 +1452,7 @@
     "flight_nos": "EY 217 + EY 31"
    },
    {
-    "price": 98475,
+    "price": 97645,
     "airline": "SWISS",
     "to": "CDG",
     "stops": 1,
@@ -1850,7 +1465,20 @@
     "flight_nos": "LX 147 + LX 632"
    },
    {
-    "price": 99227,
+    "price": 125995,
+    "airline": "Air France",
+    "to": "CDG",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "02:40",
+    "arrives": "08:20",
+    "next_day": false,
+    "journey_min": 550,
+    "flight_nos": "AF 283"
+   },
+   {
+    "price": 127451,
     "airline": "Air India",
     "to": "CDG",
     "stops": 0,
@@ -1863,7 +1491,7 @@
     "flight_nos": "AI 143"
    },
    {
-    "price": 101327,
+    "price": 129551,
     "airline": "Air India",
     "to": "CDG",
     "stops": 0,
@@ -1874,23 +1502,10 @@
     "next_day": false,
     "journey_min": 585,
     "flight_nos": "AI 147"
-   },
-   {
-    "price": 105352,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "02:40",
-    "arrives": "08:20",
-    "next_day": false,
-    "journey_min": 550,
-    "flight_nos": "AF 283"
    }
   ],
-  "2027-03-31": [],
-  "2027-04-01": [
+  "2027-04-01": [],
+  "2027-04-02": [
    {
     "price": 28757,
     "airline": "Kuwait Airways",
@@ -1919,7 +1534,7 @@
     ]
    },
    {
-    "price": 29187,
+    "price": 39528,
     "airline": "Gulf Air",
     "to": "CDG",
     "stops": 1,
@@ -1930,73 +1545,52 @@
     "next_day": true,
     "journey_min": 1830,
     "flight_nos": "GF 131 + GF 19",
-    "sites": []
-   },
-   {
-    "price": 39453,
-    "airline": "IndiGo / Qatar Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DOH",
-    "layover_min": 550,
-    "departs": "21:30",
-    "arrives": "14:25",
-    "next_day": true,
-    "journey_min": 1225,
-    "flight_nos": "6E 1307 + QR 39",
     "sites": [
      {
-      "name": "Qatar Airways (airline)",
-      "price": 39453
-     },
-     {
-      "name": "Wego",
-      "price": 40713
-     },
-     {
-      "name": "Gotogate",
-      "price": 42722
+      "name": "Travomint",
+      "price": 39528
      }
     ]
    },
    {
-    "price": 41129,
-    "airline": "Finnair",
+    "price": 46535,
+    "airline": "IndiGo / Qatar Airways",
     "to": "CDG",
     "stops": 1,
-    "via": "HEL",
-    "layover_min": 105,
-    "departs": "07:40",
-    "arrives": "18:15",
-    "next_day": false,
-    "journey_min": 845,
-    "flight_nos": "AY 122 + AY 1577"
+    "via": "DOH",
+    "layover_min": 455,
+    "departs": "15:55",
+    "arrives": "07:30",
+    "next_day": true,
+    "journey_min": 1145,
+    "flight_nos": "6E 1345 + QR 41",
+    "sites": [
+     {
+      "name": "Qatar Airways (airline)",
+      "price": 46535
+     },
+     {
+      "name": "Wego",
+      "price": 48168
+     },
+     {
+      "name": "Gotogate",
+      "price": 50177
+     }
+    ]
    },
    {
-    "price": 42430,
-    "airline": "Oman Air",
+    "price": 46726,
+    "airline": "Etihad",
     "to": "CDG",
     "stops": 1,
-    "via": "MCT",
-    "layover_min": 205,
-    "departs": "08:55",
-    "arrives": "19:45",
+    "via": "AUH",
+    "layover_min": 80,
+    "departs": "04:50",
+    "arrives": "14:00",
     "next_day": false,
-    "journey_min": 860,
-    "flight_nos": "WY 242 + WY 131"
-   },
-   {
-    "price": 49667,
-    "airline": "Emirates",
-    "to": "CDG",
-    "stops": 1,
-    "via": "DXB",
-    "layover_min": 100,
-    "departs": "11:00",
-    "arrives": "20:00",
-    "next_day": false,
-    "journey_min": 750,
-    "flight_nos": "EK 511 + EK 75"
+    "journey_min": 760,
+    "flight_nos": "EY 219 + EY 35"
    },
    {
     "price": 50155,
@@ -2012,20 +1606,33 @@
     "flight_nos": "GF 135 + GF 19"
    },
    {
-    "price": 50190,
-    "airline": "LOT",
+    "price": 51877,
+    "airline": "EgyptAir",
     "to": "CDG",
     "stops": 1,
-    "via": "WAW",
-    "layover_min": 220,
-    "departs": "08:00",
-    "arrives": "18:50",
+    "via": "CAI",
+    "layover_min": 70,
+    "departs": "12:00",
+    "arrives": "21:05",
     "next_day": false,
-    "journey_min": 860,
-    "flight_nos": "LO 72 + LO 335"
+    "journey_min": 755,
+    "flight_nos": "MS 974 + MS 801"
    },
    {
-    "price": 70997,
+    "price": 53439,
+    "airline": "Oman Air",
+    "to": "CDG",
+    "stops": 1,
+    "via": "MCT",
+    "layover_min": 205,
+    "departs": "08:55",
+    "arrives": "19:45",
+    "next_day": false,
+    "journey_min": 860,
+    "flight_nos": "WY 242 + WY 131"
+   },
+   {
+    "price": 54486,
     "airline": "Air India",
     "to": "CDG",
     "stops": 0,
@@ -2038,20 +1645,7 @@
     "flight_nos": "AI 143"
    },
    {
-    "price": 72472,
-    "airline": "SWISS",
-    "to": "CDG",
-    "stops": 1,
-    "via": "ZRH",
-    "layover_min": 65,
-    "departs": "01:05",
-    "arrives": "08:55",
-    "next_day": false,
-    "journey_min": 680,
-    "flight_nos": "LX 147 + LX 632"
-   },
-   {
-    "price": 73097,
+    "price": 56586,
     "airline": "Air India",
     "to": "CDG",
     "stops": 0,
@@ -2064,7 +1658,7 @@
     "flight_nos": "AI 147"
    },
    {
-    "price": 125995,
+    "price": 66607,
     "airline": "Air France",
     "to": "CDG",
     "stops": 0,
@@ -2075,8 +1669,20 @@
     "next_day": false,
     "journey_min": 550,
     "flight_nos": "AF 283"
+   },
+   {
+    "price": 73427,
+    "airline": "SWISS",
+    "to": "CDG",
+    "stops": 1,
+    "via": "ZRH",
+    "layover_min": 65,
+    "departs": "01:05",
+    "arrives": "08:55",
+    "next_day": false,
+    "journey_min": 680,
+    "flight_nos": "LX 147 + LX 632"
    }
-  ],
-  "2027-04-02": []
+  ]
  }
 }
