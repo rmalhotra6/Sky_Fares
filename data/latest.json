@@ -1,7 +1,7 @@
 {
- "scraped_at": "2026-12-18T09:40:00Z",
- "searches_ok": 34,
- "searches_failed": 4,
+ "scraped_at": "2026-12-18T10:40:00Z",
+ "searches_ok": 36,
+ "searches_failed": 2,
  "booking_status": "skipped",
  "watched_sites": [
   "MakeMyTrip",
@@ -32,6 +32,7 @@
   "2027-03-29": [],
   "2027-03-30": [],
   "2027-03-31": [],
-  "2027-04-01": []
+  "2027-04-01": [],
+  "2027-04-02": []
  }
 }
