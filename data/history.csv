@@ -8834,3 +8834,5 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-12-19T05:46:00Z,2027-03-19,25069,61845,25069,,Kuwait Airways,via KWI,11,,
 2026-12-19T05:46:00Z,2027-03-21,25069,54421,25069,70103,Kuwait Airways,via KWI,12,,
 2026-12-19T05:46:00Z,2027-03-31,25069,125906,25069,,Kuwait Airways,via KWI,13,25069,Kuwait Airways (airline)
+2026-12-19T08:46:00Z,2027-03-22,25069,54421,25069,,Kuwait Airways,via KWI,11,,
+2026-12-19T08:46:00Z,2027-03-23,25069,48142,25069,,Kuwait Airways,via KWI,11,,
