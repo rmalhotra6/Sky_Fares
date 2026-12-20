@@ -1,8 +1,8 @@
 {
- "scraped_at": "2026-12-20T20:16:00Z",
- "searches_ok": 37,
- "searches_failed": 1,
- "booking_status": "0 of 1 flights had booking-site prices",
+ "scraped_at": "2026-12-20T21:16:00Z",
+ "searches_ok": 36,
+ "searches_failed": 2,
+ "booking_status": "skipped",
  "watched_sites": [
   "MakeMyTrip",
   "Goibibo",
@@ -21,22 +21,7 @@
   "2027-03-18": [],
   "2027-03-19": [],
   "2027-03-20": [],
-  "2027-03-21": [
-   {
-    "price": 70103,
-    "airline": "British Airways / Vueling",
-    "to": "ORY",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 215,
-    "departs": "07:30",
-    "arrives": "18:00",
-    "next_day": false,
-    "journey_min": 900,
-    "flight_nos": "BA 136 + VY 8058",
-    "sites": []
-   }
-  ],
+  "2027-03-21": [],
   "2027-03-22": [],
   "2027-03-23": [],
   "2027-03-24": [],
