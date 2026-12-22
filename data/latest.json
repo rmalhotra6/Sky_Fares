@@ -1,8 +1,8 @@
 {
- "scraped_at": "2026-12-22T21:29:00Z",
- "searches_ok": 38,
- "searches_failed": 0,
- "booking_status": "0 of 6 flights had booking-site prices",
+ "scraped_at": "2026-12-22T22:29:00Z",
+ "searches_ok": 35,
+ "searches_failed": 3,
+ "booking_status": "0 of 9 flights had booking-site prices",
  "watched_sites": [
   "MakeMyTrip",
   "Goibibo",
@@ -15,7 +15,50 @@
  "currency": "INR",
  "by_site": {},
  "options": {
-  "2027-03-15": [],
+  "2027-03-15": [
+   {
+    "price": 61964,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 455,
+    "departs": "03:20",
+    "arrives": "17:45",
+    "next_day": false,
+    "journey_min": 1135,
+    "flight_nos": "BA 142 + VY 8058",
+    "sites": []
+   },
+   {
+    "price": 63350,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 1440,
+    "departs": "10:50",
+    "arrives": "17:45",
+    "next_day": true,
+    "journey_min": 2125,
+    "flight_nos": "BA 256 + VY 8058",
+    "sites": []
+   },
+   {
+    "price": 70144,
+    "airline": "British Airways / Vueling",
+    "to": "ORY",
+    "stops": 1,
+    "via": "LHR",
+    "layover_min": 200,
+    "departs": "07:30",
+    "arrives": "17:45",
+    "next_day": false,
+    "journey_min": 885,
+    "flight_nos": "BA 136 + VY 8058",
+    "sites": []
+   }
+  ],
   "2027-03-16": [
    {
     "price": 28206,
@@ -196,7 +239,6 @@
    }
   ],
   "2027-03-18": [],
-  "2027-03-19": [],
   "2027-03-20": [],
   "2027-03-21": [],
   "2027-03-22": [],
