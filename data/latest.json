@@ -1,8 +1,8 @@
 {
- "scraped_at": "2026-12-23T23:36:00Z",
+ "scraped_at": "2026-12-24T00:36:00Z",
  "searches_ok": 38,
  "searches_failed": 0,
- "booking_status": "1 of 3 flights had booking-site prices",
+ "booking_status": "skipped",
  "watched_sites": [
   "MakeMyTrip",
   "Goibibo",
@@ -13,22 +13,7 @@
   "Skyscanner"
  ],
  "currency": "INR",
- "by_site": {
-  "Gotogate": {
-   "price": 40626,
-   "date": "2027-04-01",
-   "airline": "Azerbaijan Airlines",
-   "route": "via GYD",
-   "departs": "04:15"
-  },
-  "Azerbaijan Airlines (airline)": {
-   "price": 40763,
-   "date": "2027-04-01",
-   "airline": "Azerbaijan Airlines",
-   "route": "via GYD",
-   "departs": "04:15"
-  }
- },
+ "by_site": {},
  "options": {
   "2027-03-15": [],
   "2027-03-16": [],
@@ -47,176 +32,7 @@
   "2027-03-29": [],
   "2027-03-30": [],
   "2027-03-31": [],
-  "2027-04-01": [
-   {
-    "price": 28766,
-    "airline": "Kuwait Airways",
-    "to": "CDG",
-    "stops": 1,
-    "via": "KWI",
-    "layover_min": 190,
-    "departs": "03:00",
-    "arrives": "13:35",
-    "next_day": false,
-    "journey_min": 845,
-    "flight_nos": "KU 382 + KU 167",
-    "sites": []
-   },
-   {
-    "price": 30916,
-    "airline": "Gulf Air",
-    "to": "CDG",
-    "stops": 1,
-    "via": "BAH",
-    "layover_min": 110,
-    "departs": "21:50",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 815,
-    "flight_nos": "GF 135 + GF 19",
-    "sites": []
-   },
-   {
-    "price": 40767,
-    "airline": "Azerbaijan Airlines",
-    "to": "CDG",
-    "stops": 1,
-    "via": "GYD",
-    "layover_min": 1410,
-    "departs": "04:15",
-    "arrives": "10:55",
-    "next_day": true,
-    "journey_min": 2050,
-    "flight_nos": "J2 508 + J2 133",
-    "sites": [
-     {
-      "name": "Gotogate",
-      "price": 40626
-     },
-     {
-      "name": "Azerbaijan Airlines (airline)",
-      "price": 40763
-     }
-    ]
-   },
-   {
-    "price": 41111,
-    "airline": "Finnair",
-    "to": "CDG",
-    "stops": 1,
-    "via": "HEL",
-    "layover_min": 105,
-    "departs": "07:40",
-    "arrives": "18:15",
-    "next_day": false,
-    "journey_min": 845,
-    "flight_nos": "AY 122 + AY 1577"
-   },
-   {
-    "price": 45730,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 515,
-    "departs": "15:55",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 1170,
-    "flight_nos": "EY 215 + EY 31"
-   },
-   {
-    "price": 47018,
-    "airline": "Turkish Airlines",
-    "to": "CDG",
-    "stops": 1,
-    "via": "IST",
-    "layover_min": 210,
-    "departs": "06:20",
-    "arrives": "17:05",
-    "next_day": false,
-    "journey_min": 855,
-    "flight_nos": "TK 717 + TK 1833"
-   },
-   {
-    "price": 48200,
-    "airline": "Air India",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "13:00",
-    "arrives": "19:15",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AI 143"
-   },
-   {
-    "price": 50300,
-    "airline": "Air India",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "05:00",
-    "arrives": "11:15",
-    "next_day": false,
-    "journey_min": 585,
-    "flight_nos": "AI 147"
-   },
-   {
-    "price": 55364,
-    "airline": "Etihad",
-    "to": "CDG",
-    "stops": 1,
-    "via": "AUH",
-    "layover_min": 200,
-    "departs": "21:15",
-    "arrives": "07:55",
-    "next_day": true,
-    "journey_min": 850,
-    "flight_nos": "EY 217 + EY 31"
-   },
-   {
-    "price": 66871,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "09:10",
-    "arrives": "14:55",
-    "next_day": false,
-    "journey_min": 555,
-    "flight_nos": "AF 227"
-   },
-   {
-    "price": 70399,
-    "airline": "Lufthansa",
-    "to": "CDG",
-    "stops": 1,
-    "via": "FRA",
-    "layover_min": 65,
-    "departs": "02:50",
-    "arrives": "10:30",
-    "next_day": false,
-    "journey_min": 670,
-    "flight_nos": "LH 761 + LH 1044"
-   },
-   {
-    "price": 161676,
-    "airline": "Air France",
-    "to": "CDG",
-    "stops": 0,
-    "via": null,
-    "layover_min": null,
-    "departs": "02:40",
-    "arrives": "08:20",
-    "next_day": false,
-    "journey_min": 550,
-    "flight_nos": "AF 283"
-   }
-  ],
+  "2027-04-01": [],
   "2027-04-02": []
  }
 }
