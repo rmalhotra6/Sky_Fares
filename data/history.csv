@@ -9063,3 +9063,4 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-12-28T06:01:00Z,2027-03-28,28784,71026,28784,,Kuwait Airways,via KWI,14,,
 2026-12-28T06:01:00Z,2027-04-01,28784,48236,28784,,Kuwait Airways,via KWI,12,,
 2026-12-28T07:01:00Z,2027-03-26,27875,72302,27875,,IndiGo / Qatar Airways,via DOH,12,28784,Kuwait Airways (airline)
+2026-12-28T08:01:00Z,2027-03-16,27875,48236,27875,,IndiGo / Qatar Airways,via DOH,10,,
