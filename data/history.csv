@@ -9076,3 +9076,5 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2026-12-29T20:10:00Z,2027-03-27,49053,,,49053,British Airways / Vueling,via LHR,2,62299,British Airways (airline)
 2026-12-29T20:10:00Z,2027-03-28,28810,71100,28810,,Kuwait Airways,via KWI,15,,
 2026-12-29T20:10:00Z,2027-03-31,28810,99330,28810,,Kuwait Airways,via KWI,13,,
+2026-12-29T22:11:00Z,2027-03-18,25135,82818,25135,,Kuwait Airways,via KWI,11,,
+2026-12-29T22:11:00Z,2027-03-26,62299,,,62299,British Airways / Vueling,via LHR,1,,
