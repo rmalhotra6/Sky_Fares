@@ -1,4 +1,4 @@
-https://www.google.com/travel/flights/booking?tfs=CBwQAhpgEgoyMDI3LTAzLTE1Ih8KA0RFTBIKMjAyNy0wMy0xNRoDS1dJKgJLVTIDMzgyIh8KA0tXSRIKMjAyNy0wMy0xNRoDQ0RHKgJLVTIDMTY3agcIARIDREVMcgcIARIDQ0RHQAFIAXABggELCP___________wGYAQI&hl=en-GB&curr=INR&gl=IN
+https://www.google.com/travel/flights/booking?tfs=CBwQAhphEgoyMDI3LTAzLTE1Ih8KA0RFTBIKMjAyNy0wMy0xNRoDTEhSKgJCQTIDMTM2IiAKA0xIUhIKMjAyNy0wMy0xNRoDT1JZKgJWWTIEODA1OGoHCAESA0RFTHIHCAESA09SWUABSAFwAYIBCwj___________8BmAEC&hl=en-GB&curr=INR&gl=IN
 
 Skip to main content
 Accessibility feedback
@@ -29,9 +29,9 @@ Non-stop
 from ₹11,975
 New Delhi
 Bengaluru
-13 Mar – 22 Mar
+6 Mar – 15 Mar
 1 stop
-from ₹17,409
+from ₹17,891
 New Delhi
 Srinagar
 19 Feb – 25 Feb
