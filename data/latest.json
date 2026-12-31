@@ -1,7 +1,7 @@
 {
- "scraped_at": "2026-12-31T01:17:00Z",
- "searches_ok": 29,
- "searches_failed": 9,
+ "scraped_at": "2026-12-31T02:17:00Z",
+ "searches_ok": 37,
+ "searches_failed": 1,
  "booking_status": "skipped",
  "watched_sites": [
   "MakeMyTrip",
@@ -15,6 +15,9 @@
  "currency": "INR",
  "by_site": {},
  "options": {
+  "2027-03-15": [],
+  "2027-03-16": [],
+  "2027-03-17": [],
   "2027-03-18": [],
   "2027-03-19": [],
   "2027-03-20": [],
