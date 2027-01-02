@@ -1,4 +1,4 @@
-"""Checks one-way Delhi -> Paris fares (max 1 stop) for every travel date once,
+"""Checks one-way Switzerland (Zurich, Geneva, Basel) -> Delhi fares (max 1 stop) for every travel date once,
 then opens Google Flights' booking page for the cheapest flights on each date to
 read the prices that booking sites (MakeMyTrip, Goibibo, EaseMyTrip, ixigo,
 Cleartrip, airline websites, ...) charge. GitHub runs this every hour."""
@@ -19,10 +19,11 @@ from primp import Client
 from selectolax.lexbor import LexborHTMLParser
 
 # ---- settings you may change ----
-ORIGIN = "DEL"
-DESTINATIONS = ["CDG", "ORY"]          # Paris Charles de Gaulle, Paris Orly
-START_DATE = date(2027, 3, 15)
-END_DATE = date(2027, 4, 2)
+ORIGINS = ["ZRH", "GVA", "BSL"]        # Zurich, Geneva, Basel-Mulhouse
+DESTINATION = "DEL"
+START_DATE = date(2027, 4, 10)
+END_DATE = date(2027, 4, 12)
+BOOKED_PER_PERSON = 26500              # your booked return: Rs 53,000 for two
 MAX_STOPS = 1
 SEAT = "economy"
 ADULTS = 1
@@ -36,8 +37,8 @@ OTHER_SITES = ["Yatra", "Trip.com", "Gotogate", "Mytrip", "Kiwi.com", "Booking.c
 HISTORY = "data/history.csv"
 LATEST = "data/latest.json"
 DEBUG_DIR = "data/debug"
-FIELDS = ["scraped_at", "travel_date", "min_all", "min_nonstop", "min_cdg", "min_ory",
-          "best_airline", "best_route", "n_options", "best_site_price", "best_site"]
+FIELDS = ["scraped_at", "travel_date", "min_all", "min_nonstop", "min_zrh", "min_gva", "min_bsl",
+          "best_airline", "best_route", "best_from", "n_options", "best_site_price", "best_site"]
 SEAT_CODE = {"economy": 1, "premium-economy": 2, "business": 3, "first": 4}[SEAT]
 
 
@@ -51,10 +52,10 @@ def _get(lst, *idx):
     return lst
 
 
-def google_search(travel_date, dest):
+def google_search(travel_date, origin, dest):
     """Return itineraries from BOTH 'Top flights' (section 2) and 'Other flights' (section 3)."""
     q = create_query(
-        flights=[FlightQuery(date=travel_date.isoformat(), from_airport=ORIGIN, to_airport=dest)],
+        flights=[FlightQuery(date=travel_date.isoformat(), from_airport=origin, to_airport=dest)],
         seat=SEAT, trip="one-way", passengers=Passengers(adults=ADULTS),
         currency=CURRENCY, language="en-GB", max_stops=MAX_STOPS,
         hide_separate_and_self_transfer=True,
@@ -94,7 +95,7 @@ def google_search(travel_date, dest):
     return itins
 
 
-def summarise(travel_date, dest, itins):
+def summarise(travel_date, origin, dest, itins):
     out, seen = [], set()
     for it in itins:
         legs = it["legs"]
@@ -110,7 +111,7 @@ def summarise(travel_date, dest, itins):
         out.append({
             "price": it["price"],
             "airline": " / ".join(it["airlines"]).replace(",", " "),
-            "to": dest, "stops": len(legs) - 1, "via": via, "layover_min": layover,
+            "from": origin, "to": dest, "stops": len(legs) - 1, "via": via, "layover_min": layover,
             "departs": first["dep"].strftime("%H:%M"), "arrives": last["arr"].strftime("%H:%M"),
             "next_day": last["arr"].date() != travel_date,
             "journey_min": sum(l["dur"] for l in legs) + (layover or 0),
@@ -302,16 +303,16 @@ def main():
 
     options, ok, failed = {}, 0, 0
     for td in dates:
-        for dest in DESTINATIONS:
+        for origin in ORIGINS:
             for attempt in range(3):
                 try:
-                    rows = summarise(td, dest, google_search(td, dest))
+                    rows = summarise(td, origin, DESTINATION, google_search(td, origin, DESTINATION))
                     ok += 1
                     options.setdefault(td.isoformat(), []).extend(rows)
-                    print(f"{td} {dest}: {len(rows)} options")
+                    print(f"{td} {origin}: {len(rows)} options")
                     break
                 except Exception as e:
-                    print(f"{td} {dest}: attempt {attempt + 1} failed: {type(e).__name__}: {e}")
+                    print(f"{td} {origin}: attempt {attempt + 1} failed: {type(e).__name__}: {e}")
                     time.sleep(15 * (attempt + 1))
             else:
                 failed += 1
@@ -341,10 +342,12 @@ def main():
                 "scraped_at": stamp, "travel_date": td,
                 "min_all": best["price"],
                 "min_nonstop": mins(lambda r: r["stops"] == 0),
-                "min_cdg": mins(lambda r: r["to"] == "CDG"),
-                "min_ory": mins(lambda r: r["to"] == "ORY"),
+                "min_zrh": mins(lambda r: r["from"] == "ZRH"),
+                "min_gva": mins(lambda r: r["from"] == "GVA"),
+                "min_bsl": mins(lambda r: r["from"] == "BSL"),
                 "best_airline": best["airline"],
                 "best_route": "Non-stop" if best["stops"] == 0 else f"via {best['via']}",
+                "best_from": best["from"],
                 "n_options": len(rows),
                 "best_site_price": site_best["price"] if site_best else "",
                 "best_site": site_best["name"].replace(",", " ") if site_best else "",
@@ -359,13 +362,13 @@ def main():
                 if cur is None or s["price"] < cur["price"]:
                     by_site[s["name"]] = {"price": s["price"], "date": td, "airline": r["airline"],
                                           "route": "Non-stop" if r["stops"] == 0 else f"via {r['via']}",
-                                          "departs": r["departs"]}
+                                          "departs": r["departs"], "from": r["from"]}
 
     trimmed = {}
     for td, rows in options.items():
         seen, keep = set(), []
         for r in sorted(rows, key=lambda r: r["price"]):
-            k = (r["airline"], r["departs"], r["via"], r["to"])
+            k = (r["airline"], r["departs"], r["via"], r["from"])
             if k not in seen:
                 seen.add(k)
                 keep.append({k2: v for k2, v in r.items() if not k2.startswith("_")})
@@ -374,6 +377,7 @@ def main():
     with open(LATEST, "w") as fh:
         json.dump({"scraped_at": stamp, "searches_ok": ok, "searches_failed": failed,
                    "booking_status": booking_status, "watched_sites": WATCHED_SITES,
+                   "booked_per_person": BOOKED_PER_PERSON,
                    "currency": CURRENCY, "by_site": by_site, "options": trimmed}, fh, indent=1)
     print(f"Done: {ok} searches ok, {failed} failed; booking sites: {booking_status}")
 

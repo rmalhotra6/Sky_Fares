@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Delhi → Paris fares</title>
+<title>Switzerland → Delhi fares</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
@@ -62,14 +62,17 @@ td.price { font-weight: 600; }
 .hourly .chg.up { color: var(--bad); } .hourly .chg.down { color: var(--good); }
 .site-more { color: var(--muted); font-size: .82rem; }
 tr.watched td:first-child { font-weight: 600; }
+.booked { margin: 10px 0 0; color: var(--muted); }
+.ok { color: var(--good); font-weight: 600; }
 .empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 6px; padding: 28px; color: var(--muted); }
 </style>
 </head>
 <body>
 <main>
-  <h1>Delhi → Paris, one-way</h1>
-  <p class="sub">15 March – 2 April 2027 · non-stop or one stop · 1 adult, economy · checked every hour on Google Flights and its booking sites</p>
+  <h1>Switzerland → Delhi, one-way</h1>
+  <p class="sub">10 – 12 April 2027 · from Zurich, Geneva or Basel · non-stop or one stop · 1 adult, economy · checked every hour on Google Flights and its booking sites</p>
   <div id="status" class="status">Loading fares…</div>
+  <p id="booked" class="booked">Your booked return: <strong>₹26,500 per person</strong> (₹53,000 for two). Dates and flights at or below this are marked ✓.</p>
 
   <div id="app" hidden>
     <div class="controls">
@@ -101,14 +104,16 @@ tr.watched td:first-child { font-weight: 600; }
 
     <h2 id="tableTitle">Flights on the selected date</h2>
     <div class="table-wrap"><table>
-      <thead><tr><th>Fare</th><th>Airline</th><th>Departs DEL</th><th>Arrives</th><th>Airport</th><th>Route</th><th>Journey</th><th>Booking sites</th></tr></thead>
+      <thead><tr><th>Fare</th><th>Airline</th><th>From</th><th>Departs</th><th>Arrives DEL</th><th>Route</th><th>Journey</th><th>Booking sites</th></tr></thead>
       <tbody id="rows"></tbody>
     </table></div>
   </div>
 </main>
 
 <script>
-const START = "2027-03-15", END = "2027-04-02";
+const START = "2027-04-10", END = "2027-04-12";
+let BOOKED = 26500;
+const CITY = { ZRH: "Zurich", GVA: "Geneva", BSL: "Basel" };
 const $ = (id) => document.getElementById(id);
 const inr = (n) => (n === "" || n == null || isNaN(n)) ? "—" : "₹" + Number(n).toLocaleString("en-IN");
 const fmtDay = (iso, opts = { weekday: "short", day: "numeric", month: "short" }) =>
@@ -133,7 +138,7 @@ function parseCSV(text) {
   return lines.filter(Boolean).map((l) => {
     const v = l.split(","), o = {};
     keys.forEach((k, i) => o[k] = v[i] ?? "");
-    for (const k of ["min_all", "min_nonstop", "min_cdg", "min_ory", "n_options", "best_site_price"]) o[k] = o[k] === "" ? "" : Number(o[k]);
+    for (const k of ["min_all", "min_nonstop", "min_zrh", "min_gva", "min_bsl", "n_options", "best_site_price"]) o[k] = o[k] === "" ? "" : Number(o[k]);
     return o;
   });
 }
@@ -157,6 +162,7 @@ async function load() {
     st.classList.add("warn");
     st.textContent += ago > 180 ? " · checks seem to have stopped, see the setup guide" : " · many searches failed, see the setup guide";
   }
+  if (latest.booked_per_person) BOOKED = latest.booked_per_person;
   $("app").hidden = false;
   $("mode").value = store.get("mode") || "min_all";
   $("alert").value = store.get("alert") || "";
@@ -195,7 +201,7 @@ function render(first = false) {
     }
     const bell = alertBelow && p < alertBelow ? " 🔔" : "";
     return `<button class="day${p === lo ? " best" : ""}${selected.has(d) ? " sel" : ""}" data-d="${d}" style="--tint:${tint}" aria-pressed="${selected.has(d)}">
-      <div class="d">${fmtDay(d)}${bell}</div><div class="p">${inr(p)}</div>${change}</button>`;
+      <div class="d">${fmtDay(d)}${bell}${p <= BOOKED ? ' <span class="ok">✓</span>' : ""}</div><div class="p">${inr(p)}</div>${change}</button>`;
   }).join("");
 
   const b = now[bestDate];
@@ -204,6 +210,13 @@ function render(first = false) {
       : mode === "best_site_price" ? ` on ${b.best_site}.` : ", non-stop.")
     : mode === "best_site_price" ? "No booking-site prices in the latest check yet." : "No non-stop flights found on any date in the latest check.";
 
+  if (b && mode !== "min_nonstop") {
+    const diff = lo - BOOKED;
+    const from = b.best_from ? ` from ${CITY[b.best_from] || b.best_from}` : "";
+    $("bestLine").innerHTML = $("bestLine").innerHTML.replace(/\.$/, `${from}.`) +
+      (diff <= 0 ? ` That's <strong class="ok">${inr(-diff)} at or below</strong> your booked ₹26,500.`
+                 : ` That's ${inr(diff)} above your booked ₹26,500.`);
+  }
   drawSites();
   drawChart(mode);
   drawHourly(mode);
@@ -238,6 +251,8 @@ function drawChart(mode) {
       borderColor: palette[i % palette.length], backgroundColor: palette[i % palette.length],
       borderWidth: 2, pointRadius: runs.length > 48 ? 0 : 2, spanGaps: true, tension: 0.2 };
   });
+  datasets.push({ label: "Your booking", data: runs.map(() => BOOKED), borderColor: css("--muted"),
+    borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0 });
   const grid = css("--line"), text = css("--muted");
   if (chart) chart.destroy();
   if (typeof Chart === "undefined" || !$("chart")) {
@@ -260,7 +275,7 @@ function drawSites() {
   const ordered = names.filter((n) => by[n]).sort((a, b) => by[a].price - by[b].price).concat(names.filter((n) => !by[n]));
   $("sites").innerHTML = ordered.map((n) => {
     const r = by[n], w = watched.includes(n) ? ' class="watched"' : "";
-    return r ? `<tr${w}><td>${n}</td><td class="price">${inr(r.price)}</td><td>${fmtDay(r.date)}</td><td>${r.airline}</td><td>${r.route}, departs ${r.departs}</td></tr>`
+    return r ? `<tr${w}><td>${n}</td><td class="price">${inr(r.price)}</td><td>${fmtDay(r.date)}</td><td>${r.airline}</td><td>${CITY[r.from] ? CITY[r.from] + ", " : ""}${r.route}, departs ${r.departs}</td></tr>`
              : `<tr${w}><td>${n}</td><td colspan="4" class="site-more">Not listed on Google Flights for these flights this hour</td></tr>`;
   }).join("") || `<tr><td colspan="5">No booking-site prices yet.</td></tr>`;
 }
@@ -269,8 +284,8 @@ function drawTable() {
   const opts = (latest.options[tableDate] || []).filter((o) => $("mode").value !== "min_nonstop" || o.stops === 0);
   $("tableTitle").textContent = `Flights on ${fmtDay(tableDate, { weekday: "long", day: "numeric", month: "long" })} (latest check)`;
   $("rows").innerHTML = opts.length ? opts.map((o) => `<tr>
-    <td class="price">${inr(o.price)}</td><td>${o.airline}</td><td>${o.departs}</td>
-    <td>${o.arrives}${o.next_day ? " +1" : ""}</td><td>${o.to === "CDG" ? "Charles de Gaulle" : o.to === "ORY" ? "Orly" : o.to}</td>
+    <td class="price">${inr(o.price)}${o.price <= BOOKED ? ' <span class="ok">✓</span>' : ""}</td><td>${o.airline}</td><td>${CITY[o.from] || o.from || "—"}</td><td>${o.departs}</td>
+    <td>${o.arrives}${o.next_day ? " +1" : ""}</td>
     <td>${o.stops === 0 ? "Non-stop" : `via ${o.via}` + (o.layover_min != null ? ` (${hm(o.layover_min)} layover)` : "")}</td>
     <td>${hm(o.journey_min)}</td>
     <td>${!o.sites ? '<span class="site-more">not checked</span>' : !o.sites.length ? '<span class="site-more">none found</span>'
