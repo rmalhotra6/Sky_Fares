@@ -103,7 +103,9 @@ def _debug_dump(travel_date, origin, why, html):
     try:
         os.makedirs(DEBUG_DIR, exist_ok=True)
         with open(f"{DEBUG_DIR}/empty_{origin}_{travel_date}.txt", "w") as fh:
-            fh.write(why + "\n\n" + html[:60000])
+            sc = LexborHTMLParser(html).css_first(r"script.ds\:1")
+            body = sc.text() if sc is not None else html
+            fh.write(why + "\n\n" + body[:200000])
     except Exception:
         pass
 
