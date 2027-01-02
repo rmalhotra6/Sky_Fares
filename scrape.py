@@ -69,6 +69,7 @@ def google_search(travel_date, origin, dest):
         raise RuntimeError("Google returned a page without flight data (possibly blocked)")
     data = script.text().split("data:", 1)[1].rsplit(",", 1)[0]
     if data.endswith("errorHasStatus: true"):
+        _debug_dump(travel_date, origin, "error-status", html)
         return []
     payload = json.loads(data)
 
@@ -92,7 +93,19 @@ def google_search(travel_date, origin, dest):
                 })
             if legs:
                 itins.append({"price": int(price), "airlines": _get(flight, 1) or [], "legs": legs})
+    if not itins:
+        _debug_dump(travel_date, origin, "no-itineraries", html)
     return itins
+
+
+def _debug_dump(travel_date, origin, why, html):
+    """Keep what Google sent when a search finds nothing, so problems can be diagnosed."""
+    try:
+        os.makedirs(DEBUG_DIR, exist_ok=True)
+        with open(f"{DEBUG_DIR}/empty_{origin}_{travel_date}.txt", "w") as fh:
+            fh.write(why + "\n\n" + html[:60000])
+    except Exception:
+        pass
 
 
 def summarise(travel_date, origin, dest, itins):
