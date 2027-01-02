@@ -1,8 +1,8 @@
 {
- "scraped_at": "2027-01-02T19:14:00Z",
+ "scraped_at": "2027-01-02T20:14:00Z",
  "searches_ok": 6,
  "searches_failed": 3,
- "booking_status": "0 of 9 flights had booking-site prices",
+ "booking_status": "0 of 6 flights had booking-site prices",
  "watched_sites": [
   "MakeMyTrip",
   "Goibibo",
@@ -16,124 +16,94 @@
  "currency": "INR",
  "by_site": {},
  "options": {
-  "2027-04-10": [
+  "2027-04-11": [
    {
-    "price": 41450,
+    "price": 29302,
+    "airline": "Oman Air",
+    "from": "ZRH",
+    "to": "DEL",
+    "stops": 1,
+    "via": "MCT",
+    "layover_min": 330,
+    "departs": "20:35",
+    "arrives": "15:10",
+    "next_day": true,
+    "journey_min": 905,
+    "flight_nos": "WY 154 + WY 245",
+    "sites": []
+   },
+   {
+    "price": 37326,
+    "airline": "Finnair",
+    "from": "ZRH",
+    "to": "DEL",
+    "stops": 1,
+    "via": "HEL",
+    "layover_min": 245,
+    "departs": "10:40",
+    "arrives": "05:20",
+    "next_day": true,
+    "journey_min": 910,
+    "flight_nos": "AY 1512 + AY 121",
+    "sites": []
+   },
+   {
+    "price": 37326,
+    "airline": "Finnair",
+    "from": "ZRH",
+    "to": "DEL",
+    "stops": 1,
+    "via": "HEL",
+    "layover_min": 1185,
+    "departs": "19:00",
+    "arrives": "05:20",
+    "next_day": true,
+    "journey_min": 1850,
+    "flight_nos": "AY 1514 + AY 121",
+    "sites": []
+   },
+   {
+    "price": 42553,
+    "airline": "LOT Polish Airlines",
+    "from": "ZRH",
+    "to": "DEL",
+    "stops": 1,
+    "via": "WAW",
+    "layover_min": 215,
+    "departs": "10:30",
+    "arrives": "02:55",
+    "next_day": true,
+    "journey_min": 775,
+    "flight_nos": "LO 412 + LO 71"
+   },
+   {
+    "price": 42881,
+    "airline": "Turkish Airlines",
+    "from": "ZRH",
+    "to": "DEL",
+    "stops": 1,
+    "via": "IST",
+    "layover_min": 60,
+    "departs": "15:15",
+    "arrives": "04:40",
+    "next_day": true,
+    "journey_min": 595,
+    "flight_nos": "TK 1914 + TK 716"
+   },
+   {
+    "price": 42887,
     "airline": "KLM",
-    "from": "BSL",
+    "from": "ZRH",
     "to": "DEL",
     "stops": 1,
     "via": "AMS",
-    "layover_min": 130,
-    "departs": "10:15",
+    "layover_min": 180,
+    "departs": "09:20",
     "arrives": "01:20",
     "next_day": true,
-    "journey_min": 695,
-    "flight_nos": "KL 1944 + KL 871",
-    "sites": []
+    "journey_min": 750,
+    "flight_nos": "KL 1918 + KL 871"
    },
-   {
-    "price": 41460,
-    "airline": "Air France",
-    "from": "BSL",
-    "to": "DEL",
-    "stops": 1,
-    "via": "CDG",
-    "layover_min": 75,
-    "departs": "10:30",
-    "arrives": "00:45",
-    "next_day": true,
-    "journey_min": 645,
-    "flight_nos": "AF 1193 + AF 284",
-    "sites": []
-   },
-   {
-    "price": 41460,
-    "airline": "Air France",
-    "from": "BSL",
-    "to": "DEL",
-    "stops": 1,
-    "via": "CDG",
-    "layover_min": 215,
-    "departs": "14:45",
-    "arrives": "07:15",
-    "next_day": true,
-    "journey_min": 780,
-    "flight_nos": "AF 1393 + AF 228",
-    "sites": []
-   },
-   {
-    "price": 43977,
-    "airline": "Turkish Airlines",
-    "from": "BSL",
-    "to": "DEL",
-    "stops": 1,
-    "via": "IST",
-    "layover_min": 340,
-    "departs": "10:25",
-    "arrives": "04:40",
-    "next_day": true,
-    "journey_min": 885,
-    "flight_nos": "TK 1924 + TK 716"
-   },
-   {
-    "price": 43977,
-    "airline": "Turkish Airlines",
-    "from": "BSL",
-    "to": "DEL",
-    "stops": 1,
-    "via": "IST",
-    "layover_min": 1270,
-    "departs": "19:05",
-    "arrives": "04:40",
-    "next_day": true,
-    "journey_min": 1805,
-    "flight_nos": "TK 1926 + TK 716"
-   },
-   {
-    "price": 60756,
-    "airline": "Turkish Airlines / IndiGo",
-    "from": "BSL",
-    "to": "DEL",
-    "stops": 1,
-    "via": "IST",
-    "layover_min": 285,
-    "departs": "10:25",
-    "arrives": "05:20",
-    "next_day": true,
-    "journey_min": 925,
-    "flight_nos": "TK 1924 + _6E 12"
-   },
-   {
-    "price": 66527,
-    "airline": "British Airways",
-    "from": "BSL",
-    "to": "DEL",
-    "stops": 1,
-    "via": "LHR",
-    "layover_min": 225,
-    "departs": "06:05",
-    "arrives": "23:35",
-    "next_day": false,
-    "journey_min": 840,
-    "flight_nos": "BA 765 + BA 143"
-   },
-   {
-    "price": 76151,
-    "airline": "Lufthansa Cargo",
-    "from": "BSL",
-    "to": "DEL",
-    "stops": 1,
-    "via": "MUC",
-    "layover_min": 125,
-    "departs": "10:00",
-    "arrives": "23:55",
-    "next_day": false,
-    "journey_min": 625,
-    "flight_nos": "LH 2399 + LH 762"
-   }
-  ],
-  "2027-04-11": [
    {
     "price": 45910,
     "airline": "KLM",
@@ -146,8 +116,7 @@
     "arrives": "01:20",
     "next_day": true,
     "journey_min": 765,
-    "flight_nos": "KL 1930 + KL 871",
-    "sites": []
+    "flight_nos": "KL 1930 + KL 871"
    },
    {
     "price": 45920,
@@ -161,8 +130,35 @@
     "arrives": "00:35",
     "next_day": true,
     "journey_min": 635,
-    "flight_nos": "AF 1643 + AF 284",
-    "sites": []
+    "flight_nos": "AF 1643 + AF 284"
+   },
+   {
+    "price": 46923,
+    "airline": "Etihad Airways",
+    "from": "ZRH",
+    "to": "DEL",
+    "stops": 1,
+    "via": "AUH",
+    "layover_min": 130,
+    "departs": "22:20",
+    "arrives": "14:10",
+    "next_day": true,
+    "journey_min": 740,
+    "flight_nos": "EY 142 + EY 214"
+   },
+   {
+    "price": 47009,
+    "airline": "Air France",
+    "from": "GVA",
+    "to": "DEL",
+    "stops": 1,
+    "via": "CDG",
+    "layover_min": 895,
+    "departs": "20:40",
+    "arrives": "00:35",
+    "next_day": true,
+    "journey_min": 1465,
+    "flight_nos": "AF 1043 + AF 284"
    },
    {
     "price": 50210,
@@ -176,8 +172,7 @@
     "arrives": "02:55",
     "next_day": true,
     "journey_min": 775,
-    "flight_nos": "LO 418 + LO 71",
-    "sites": []
+    "flight_nos": "LO 418 + LO 71"
    },
    {
     "price": 53200,
@@ -208,18 +203,18 @@
     "flight_nos": "LX 2807 + LX 146"
    },
    {
-    "price": 55544,
-    "airline": "Lufthansa Cargo",
-    "from": "GVA",
+    "price": 57942,
+    "airline": "Air India",
+    "from": "ZRH",
     "to": "DEL",
-    "stops": 1,
-    "via": "FRA",
-    "layover_min": 185,
-    "departs": "09:10",
-    "arrives": "00:55",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "20:50",
+    "arrives": "09:30",
     "next_day": true,
-    "journey_min": 735,
-    "flight_nos": "LH 1213 + LH 760"
+    "journey_min": 550,
+    "flight_nos": "AI 152"
    },
    {
     "price": 63842,
@@ -248,6 +243,20 @@
     "next_day": true,
     "journey_min": 615,
     "flight_nos": "TK 1922 + TK 716"
+   },
+   {
+    "price": 77427,
+    "airline": "Swiss International Air Lines",
+    "from": "ZRH",
+    "to": "DEL",
+    "stops": 0,
+    "via": null,
+    "layover_min": null,
+    "departs": "12:10",
+    "arrives": "23:35",
+    "next_day": false,
+    "journey_min": 475,
+    "flight_nos": "LX 146"
    }
   ],
   "2027-04-12": [
@@ -395,7 +404,7 @@
     "flight_nos": "AF 1143 + AF 228"
    },
    {
-    "price": 45947,
+    "price": 45946,
     "airline": "LOT Polish Airlines",
     "from": "GVA",
     "to": "DEL",
