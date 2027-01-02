@@ -53,59 +53,46 @@ def _get(lst, *idx):
 
 
 def google_search(travel_date, origin, dest):
-    """Return itineraries from BOTH 'Top flights' (section 2) and 'Other flights' (section 3)."""
-    q = create_query(
-        flights=[FlightQuery(date=travel_date.isoformat(), from_airport=origin, to_airport=dest)],
-        seat=SEAT, trip="one-way", passengers=Passengers(adults=ADULTS),
-        currency=CURRENCY, language="en-GB", max_stops=MAX_STOPS,
-        hide_separate_and_self_transfer=True,
+    """One-way search through the 'fli' library, which follows Google Flights' current page format."""
+    from fli.models import Airport, PassengerInfo, SeatType, MaxStops, FlightSegment, FlightSearchFilters
+    from fli.search import SearchFlights
+    filters = FlightSearchFilters(
+        passenger_info=PassengerInfo(adults=ADULTS),
+        flight_segments=[FlightSegment(departure_airport=[[Airport[origin], 0]],
+                                       arrival_airport=[[Airport[dest], 0]],
+                                       travel_date=travel_date.isoformat())],
+        stops=MaxStops.ONE_STOP_OR_FEWER if MAX_STOPS <= 1 else MaxStops.ANY,
+        seat_type=SeatType.ECONOMY,
     )
-    params = q.params()
-    params["gl"] = "IN"  # prices as sold in India
-    client = Client(impersonate="chrome_145", impersonate_os="macos", referer=True, cookie_store=True)
-    html = client.get("https://www.google.com/travel/flights", params=params).text
-    script = LexborHTMLParser(html).css_first(r"script.ds\:1")
-    if script is None:
-        raise RuntimeError("Google returned a page without flight data (possibly blocked)")
-    data = script.text().split("data:", 1)[1].rsplit(",", 1)[0]
-    if data.endswith("errorHasStatus: true"):
-        _debug_dump(travel_date, origin, "error-status", html)
-        return []
-    payload = json.loads(data)
-
+    results = SearchFlights().search(filters, currency=CURRENCY, language="en-GB", country="IN") or []
     itins = []
-    for section in (2, 3):
-        for k in _get(payload, section, 0) or []:
-            flight, price = _get(k, 0), _get(k, 1, 0, 1)
-            if not flight or not price:
-                continue
-            legs = []
-            for L in _get(flight, 2) or []:
-                dep_t, arr_t = (_get(L, 8) or []) + [None, None], (_get(L, 10) or []) + [None, None]
-                fn = _get(L, 22) or []
-                legs.append({
-                    "from": _get(L, 3), "to": _get(L, 6),
-                    "dep": datetime(*_get(L, 20), dep_t[0] or 0, dep_t[1] or 0),
-                    "arr": datetime(*_get(L, 21), arr_t[0] or 0, arr_t[1] or 0),
-                    "dur": _get(L, 11) or 0,
-                    "carrier": fn[0] if len(fn) > 0 else None,
-                    "number": fn[1] if len(fn) > 1 else None,
-                })
-            if legs:
-                itins.append({"price": int(price), "airlines": _get(flight, 1) or [], "legs": legs})
+    for r in results:
+        if isinstance(r, tuple):
+            r = r[0]
+        if r.price is None or not r.legs:
+            continue
+        legs = [{
+            "from": l.departure_airport.name, "to": l.arrival_airport.name,
+            "dep": l.departure_datetime.replace(tzinfo=None), "arr": l.arrival_datetime.replace(tzinfo=None),
+            "dur": l.duration, "carrier": l.airline.name, "number": str(l.flight_number),
+        } for l in r.legs]
+        names = []
+        for l in r.legs:
+            n = l.airline.value
+            if n not in names:
+                names.append(n)
+        itins.append({"price": int(round(r.price)), "airlines": names, "legs": legs})
     if not itins:
-        _debug_dump(travel_date, origin, "no-itineraries", html)
+        _debug_dump(travel_date, origin, "no-itineraries (fli)", "")
     return itins
 
 
 def _debug_dump(travel_date, origin, why, html):
-    """Keep what Google sent when a search finds nothing, so problems can be diagnosed."""
+    """Note searches that found nothing, so problems can be diagnosed."""
     try:
         os.makedirs(DEBUG_DIR, exist_ok=True)
         with open(f"{DEBUG_DIR}/empty_{origin}_{travel_date}.txt", "w") as fh:
-            sc = LexborHTMLParser(html).css_first(r"script.ds\:1")
-            body = sc.text() if sc is not None else html
-            fh.write(why + "\n\n" + body[:200000])
+            fh.write(why + "\n\n" + html[:200000])
     except Exception:
         pass
 

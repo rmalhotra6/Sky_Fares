@@ -1,3 +1,0 @@
-no-itineraries
-
-AF_initDataCallback({key: 'ds:1', hash: '3', data:[[null,null,0,"WRI5a4CuLZv45LcP3tOf0Ag"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]], sideChannel: {}});
