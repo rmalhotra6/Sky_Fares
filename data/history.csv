@@ -9152,3 +9152,4 @@ scraped_at,travel_date,min_all,min_nonstop,min_cdg,min_ory,best_airline,best_rou
 2027-01-02T06:28:00Z,2027-03-18,49161,,,49161,British Airways / Vueling,via LHR,2,,
 2027-01-02T06:28:00Z,2027-03-19,28005,65204,28005,49161,IndiGo / Qatar Airways,via DOH,14,,
 2027-01-02T07:29:00Z,2027-03-26,62407,,,62407,British Airways / Vueling,via LHR,1,,
+2027-01-02T08:29:00Z,2027-03-15,35006,65903,35006,,Gulf Air,via BAH,12,,
